@@ -1,0 +1,34 @@
+{
+"work_shifts": [
+{
+"shift_name": "Day",
+"start_time": "10:30 AM",
+"end_time": "07:30 PM",
+"timezone": "IND",
+"working_days": [],
+"break_duration": null,
+"rules": [],
+"source_file": "workshift.png"
+},
+{
+"shift_name": "Evening",
+"start_time": "01:00 PM",
+"end_time": "10:00 PM",
+"timezone": "UK",
+"working_days": [],
+"break_duration": null,
+"rules": [],
+"source_file": "workshift.png"
+},
+{
+"shift_name": "Night",
+"start_time": "05:30 PM",
+"end_time": "02:30 AM",
+"timezone": "US",
+"working_days": [],
+"break_duration": null,
+"rules": [],
+"source_file": "workshift.png"
+}
+]
+}

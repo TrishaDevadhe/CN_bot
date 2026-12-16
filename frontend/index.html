@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Chat with the CloudNexus company assistant."
+    >
+    <meta name="chat-api-url" content="http://127.0.0.1:8000/chat">
+    <link rel="icon" href="data:,">
+    <title>CloudNexus AI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="CloudNexus AI home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>
+            <strong>CloudNexus</strong>
+            <small>AI assistant</small>
+          </span>
+        </a>
+        <div class="topbar-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="knowledge-mode">Company knowledge</span>
+        </div>
+      </header>
+
+      <section class="chat-panel" aria-labelledby="page-title">
+        <div class="welcome">
+          <div class="assistant-avatar" aria-hidden="true">C</div>
+          <p class="eyebrow">YOUR COMPANY ASSISTANT</p>
+          <h1 id="page-title">How can I help you today?</h1>
+          <p class="welcome-copy">
+            Ask a question about CloudNexus company information, policies, or
+            team knowledge.
+          </p>
+        </div>
+
+        <div
+          class="conversation"
+          id="messages"
+          aria-label="Conversation"
+          aria-live="polite"
+          aria-relevant="additions"
+        >
+          <article class="message assistant-message">
+            <div class="message-avatar assistant-avatar small" aria-hidden="true">
+              C
+            </div>
+            <div class="message-content">
+              <span class="message-label">CloudNexus assistant</span>
+              <p>Hi! Ask me anything about CloudNexus company information.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="suggestions" aria-label="Example questions">
+          <span class="suggestions-title">Try asking</span>
+          <div class="suggestion-list">
+            <button
+              class="suggestion"
+              type="button"
+              data-question="What are the work hours?"
+            >
+              What are the work hours?
+            </button>
+          </div>
+        </div>
+
+        <section class="document-controls" aria-label="Document questions">
+          <div class="document-upload">
+            <input
+              class="sr-only"
+              id="document-file"
+              type="file"
+              accept=".pdf,.docx,.txt,.json,application/pdf,application/json,text/plain"
+            >
+            <label class="upload-button" for="document-file">
+              <span aria-hidden="true">＋</span>
+              Upload a document
+            </label>
+            <span class="document-hint">PDF, DOCX, TXT, or JSON</span>
+          </div>
+          <div class="active-document" id="active-document" hidden>
+            <span class="active-document-name">
+              Asking about: <strong id="active-document-filename"></strong>
+            </span>
+            <button class="clear-document" id="clear-document" type="button">
+              Switch to company knowledge
+            </button>
+          </div>
+          <p
+            class="document-status"
+            id="document-status"
+            role="status"
+            aria-live="polite"
+          >
+            Upload a document to ask questions about its contents.
+          </p>
+        </section>
+
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="question">Your question</label>
+          <textarea
+            id="question"
+            rows="1"
+            placeholder="Ask anything about CloudNexus..."
+            maxlength="2000"
+            required
+          ></textarea>
+          <button type="submit" aria-label="Send message">
+            <span aria-hidden="true">↑</span>
+          </button>
+        </form>
+        <p class="disclaimer">
+          Questions use the uploaded document when selected; otherwise they use
+          company knowledge.
+        </p>
+        <p class="request-status" id="request-status" role="status" aria-live="polite"></p>
+      </section>
+
+      <footer class="footer">
+        <span>CloudNexus AI</span>
+        <span>Answers are based on company knowledge</span>
+      </footer>
+    </main>
+  </body>
+</html>

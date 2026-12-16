@@ -1,0 +1,621 @@
+{
+  "company_name": "CloudNexus",
+  "legal_entity_name": "CloudNexus DigiWeb Services Private Limited",
+  "office_locations": [
+    "Bhopal, MP",
+    "Hyderabad"
+  ],
+  "who_we_are": {
+    "timestamp": "Tuesday, February 25, 2025 12:35 PM",
+    "overview": "At CloudNexus, we are more than just an IT consulting company—we are innovators, problem-solvers, and architects of the digital future. We specialize in progressive IT solutions, cloud transformation, AI-driven automation, and enterprise consulting, helping businesses thrive in an ever-evolving tech landscape.",
+    "collaboration_and_services": "Our team of technology experts, strategists, and problem-solvers collaborates closely with clients to design tailored solutions that enhance efficiency, drive growth, and future-proof operations. Whether it's cloud migration, software development, automation, or cybersecurity, we ensure that your IT ecosystem is agile, secure, and optimized for success."
+  },
+  "why_cloudnexus": {
+    "timestamp": "Tuesday, February 25, 2025 12:36 PM",
+    "intro": "Choosing the right technology partner is crucial for business success. At CloudNexus, we don’t just offer IT solutions—we create transformative experiences that drive innovation, efficiency, and growth. Here’s why businesses trust us:",
+    "pillars": [
+      {
+        "title": "Innovative & Scalable Solutions",
+        "description": "We leverage the latest advancements in cloud computing, AI, and automation to develop smart, future-ready IT solutions. Our approach ensures your business stays ahead in the digital era."
+      },
+      {
+        "title": "Tailored Approach",
+        "description": "Every business is unique, and so are its challenges. We take a consultative approach, designing customized IT strategies that align with your goals, industry demands, and operational needs."
+      },
+      {
+        "title": "Product-Driven Innovation",
+        "description": "Beyond consulting, we develop intelligent digital products that simplify daily operations, enhance efficiency, and improve user experiences. From HRMS systems to AI-powered automation tools, our solutions make technology work for you."
+      },
+      {
+        "title": "Security & Reliability",
+        "description": "Cybersecurity and data protection are at the core of everything we do. We implement robust security protocols to safeguard your IT infrastructure, ensuring compliance, privacy, and peace of mind."
+      },
+      {
+        "title": "Expert Team & Global Experience",
+        "description": "Our team of seasoned IT consultants, engineers, and strategists brings extensive experience in helping businesses worldwide navigate complex technological landscapes."
+      },
+      {
+        "title": "Business-Centric Results",
+        "description": "We don’t just implement technology—we align it with your business objectives, ensuring measurable improvements in efficiency, productivity, and profitability."
+      },
+      {
+        "title": "End-to-End Support",
+        "description": "From initial consultation to deployment and ongoing support, we are committed to providing seamless, 24/7 assistance, ensuring smooth and uninterrupted IT operations."
+      }
+    ]
+  },
+  "vision_and_mission": {
+    "timestamp": "Tuesday, February 25, 2025 12:41 PM",
+    "vision": "To be the global leader in IT solutions and digital product innovation, empowering businesses with progressive technology that enhances efficiency, scalability, and growth. At CloudNexus, we envision a future where businesses thrive by leveraging smart, automated, and future-ready solutions.",
+    "mission": {
+      "intro": "At Cloud Nexus, our mission is to redefine the IT landscape by:",
+      "points": [
+        "Developing industry-leading IT solutions and products that enable businesses to operate efficiently, automate workflows, and stay ahead in a rapidly evolving digital world.",
+        "Transforming outdated methodologies by replacing legacy systems with modern, intelligent, and scalable solutions tailored to each business’s needs.",
+        "Driving digital innovation through AI, cloud computing, and automation, ensuring seamless integration of technology into daily business operations.",
+        "Empowering businesses of all sizes with accessible, secure, and intelligent IT infrastructure that fosters productivity and long-term success."
+      ]
+    }
+  },
+  "our_expertise": {
+    "timestamp": "Tuesday, February 25, 2025 12:53 PM",
+    "overview": "At CloudNexus, we offer a diverse range of IT solutions and digital services designed to empower businesses with progressive technology. From custom software development to cloud solutions and digital transformation, our expertise helps organizations optimize efficiency, enhance scalability, and drive innovation.",
+    "areas": [
+      {
+        "title": "Mobile App Development",
+        "description": "We design and develop high-performance mobile applications for iOS and Android, ensuring a seamless user experience with advanced functionality."
+      },
+      {
+        "title": "Web Development",
+        "description": "Our team builds responsive, fast, and secure web applications, from simple websites to complex enterprise-level platforms tailored to your business needs."
+      },
+      {
+        "title": "Software Development",
+        "description": "We create custom software solutions that streamline operations, improve efficiency, and drive business growth with modern and scalable architectures."
+      },
+      {
+        "title": "Hire Dedicated Teams",
+        "description": "Access a highly skilled team of developers, designers, and IT professionals to work on your projects, ensuring flexibility and cost efficiency."
+      },
+      {
+        "title": "Product Engineering",
+        "description": "From concept to deployment, we specialize in end-to-end product development, helping businesses bring innovative digital solutions to life."
+      },
+      {
+        "title": "UI/UX Development",
+        "description": "Our expert designers craft intuitive and engaging user interfaces, enhancing user experience with creative and functional designs."
+      },
+      {
+        "title": "Digital Transformation",
+        "description": "We help businesses modernize their legacy systems, automate processes, and integrate AI-driven solutions to stay ahead in the digital era."
+      },
+      {
+        "title": "E-Commerce Development",
+        "description": "We develop custom e-commerce platforms with secure payment gateways, seamless UI/UX, and scalable features to maximize sales and customer engagement."
+      },
+      {
+        "title": "SaaS Development",
+        "description": "From multi-tenant applications to cloud-native SaaS platforms, we create scalable, high-performance software solutions that drive business success."
+      },
+      {
+        "title": "Digital Marketing",
+        "description": "Enhance your online presence with our SEO, social media marketing, and PPC strategies, driving engagement and increasing brand visibility."
+      },
+      {
+        "title": "Technology Consulting",
+        "description": "We provide expert IT consulting services, guiding businesses in adopting the right technology stack, cloud strategy, and infrastructure planning."
+      },
+      {
+        "title": "MVP Development",
+        "description": "Transform your ideas into functional prototypes with our Minimum Viable Product (MVP) development, ensuring a fast and cost-effective launch."
+      },
+      {
+        "title": "Cloud Services",
+        "description": "We offer cloud migration, management, and optimization services, helping businesses leverage the power of AWS, Azure, and Google Cloud."
+      },
+      {
+        "title": "IT Consulting",
+        "description": "Our IT consulting services help businesses strategize, plan, and implement technology solutions that align with their objectives and enhance operational efficiency."
+      },
+      {
+        "title": "Data Science, AI & ML",
+        "description": "We develop AI-driven solutions, predictive analytics, and machine learning models to help businesses make data-backed decisions and automate processes."
+      },
+      {
+        "title": "DevOps & Cloud Automation",
+        "description": "Our DevOps services streamline development, testing, and deployment through CI/CD, containerization, and automated cloud infrastructure management."
+      },
+      {
+        "title": "IoT & Automation",
+        "description": "We create smart IoT solutions and automation frameworks that enable businesses to optimize operations, enhance efficiency, and improve data-driven decision-making."
+      },
+      {
+        "title": "Cybersecurity & Compliance",
+        "description": "Our cybersecurity solutions protect businesses from digital threats with risk assessments, secure cloud environments, data encryption, and compliance management."
+      },
+      {
+        "title": "System Architecture & Design",
+        "description": "We design scalable, secure, and high-performance system architectures, ensuring optimal functionality, maintainability, and future scalability."
+      }
+    ]
+  },
+  "solutions_and_domains": {
+    "app_development_web_mobile": {
+      "timestamp": "Tuesday, February 25, 2025 1:34 PM",
+      "offerings": [
+        {
+          "title": "FinTech – AI-Powered Financial Management App",
+          "description": "A secure and AI-driven personal finance app that helps users track expenses, manage budgets, invest smartly, and analyze spending patterns. Features include automated savings plans, fraud detection, digital wallets, and seamless payment integration."
+        },
+        {
+          "title": "MedTech – Telemedicine & Remote Healthcare App",
+          "description": "A HIPAA-compliant telehealth platform that enables virtual doctor consultations, remote patient monitoring, AI-powered diagnostics, and e-prescriptions. Integrated with wearables and EHR systems, this app enhances accessibility to medical care."
+        },
+        {
+          "title": "EdTech – AI-Driven E-Learning Platform",
+          "description": "An interactive and adaptive learning platform that leverages AI and gamification to personalize education. Features include live classes, AI tutors, quizzes, progress tracking, and collaborative learning tools for students and professionals."
+        },
+        {
+          "title": "Enterprise – Smart Business Operations & ERP App",
+          "description": "A custom-built enterprise application that automates and integrates HR, finance, inventory, and project management. Features AI-powered analytics, workflow automation, real-time dashboards, and cloud-based collaboration tools to streamline operations."
+        }
+      ]
+    },
+    "cloud_and_devops": {
+      "timestamp": "Tuesday, February 25, 2025 1:53 PM",
+      "offerings": [
+        {
+          "number": 1,
+          "title": "Cloud-Native Application Development",
+          "description": "Build and deploy scalable, high-performance cloud-native applications using microservices architecture, Kubernetes, and serverless computing on platforms like AWS, Azure, and Google Cloud."
+        },
+        {
+          "number": 2,
+          "title": "DevOps & CI/CD Automation",
+          "description": "Accelerate software delivery with CI/CD pipelines, automated testing, containerization (Docker, Kubernetes), and infrastructure as code (IaC) to ensure seamless integration and continuous deployment."
+        },
+        {
+          "number": 3,
+          "title": "Cloud Migration & Modernization",
+          "description": "Seamlessly migrate on-premise infrastructure, applications, and databases to the cloud while modernizing legacy systems for better scalability, security, and cost efficiency."
+        },
+        {
+          "number": 4,
+          "title": "Cloud Security & Compliance",
+          "description": "Implement robust cloud security solutions with identity and access management (IAM), encryption, threat detection, and compliance automation to protect cloud workloads from cyber threats."
+        }
+      ]
+    },
+    "cyber_security": {
+      "timestamp": "Tuesday, February 25, 2025 1:50 PM",
+      "offerings": [
+        {
+          "title": "Advanced Threat Detection & Prevention",
+          "description": "A real-time cybersecurity solution that leverages AI and machine learning to identify and mitigate potential cyber threats, including malware, phishing attacks, and ransomware. This ensures proactive security for businesses of all sizes."
+        },
+        {
+          "title": "Identity & Access Management (IAM) Solutions",
+          "description": "A robust IAM system that enables multi-factor authentication (MFA), role-based access control (RBAC), and biometric authentication to protect sensitive business data and ensure only authorized personnel have access."
+        },
+        {
+          "title": "Cloud Security & Compliance Services",
+          "description": "Comprehensive cloud security solutions that safeguard AWS, Azure, and Google Cloud environments from cyber threats. Includes data encryption, security audits, compliance management (GDPR, HIPAA, ISO), and automated threat response."
+        },
+        {
+          "title": "Security Risk Assessment & Penetration Testing",
+          "description": "A cybersecurity audit and penetration testing service that helps businesses identify vulnerabilities, assess risks, and strengthen their IT infrastructure by simulating real-world cyberattacks and providing actionable security recommendations."
+        }
+      ]
+    },
+    "iot_and_automation_solutions": {
+      "timestamp": "Tuesday, February 25, 2025 1:46 PM",
+      "offerings": [
+        {
+          "title": "Smart Industrial Automation System",
+          "description": "An IoT-powered industrial automation solution that enhances manufacturing efficiency by enabling real-time monitoring, predictive maintenance, and remote equipment control. It reduces downtime and optimizes production workflows."
+        },
+        {
+          "title": "Smart Home & Office Automation",
+          "description": "A cloud-connected IoT platform that automates lighting, security systems, HVAC, and energy management. Users can control devices remotely via mobile apps, voice assistants, and AI-based automation triggers for energy efficiency and security."
+        },
+        {
+          "title": "IoT-Based Fleet & Asset Management",
+          "description": "An AI-powered fleet and asset tracking system that uses GPS, RFID, and IoT sensors to monitor vehicle health, driver behavior, fuel consumption, and logistics operations in real time, improving efficiency and reducing operational costs."
+        },
+        {
+          "title": "AI-Driven Smart Healthcare Monitoring",
+          "description": "An IoT-based remote patient monitoring system that collects real-time health data using wearables and smart sensors. It enables AI-driven diagnostics, alerts for critical conditions, and seamless integration with healthcare providers."
+        }
+      ]
+    },
+    "data_science": {
+      "timestamp": "Tuesday, February 25, 2025 1:56 PM",
+      "offerings": [
+        {
+          "title": "Predictive Analytics for Business Intelligence",
+          "description": "Leverage machine learning and AI to analyze historical data and predict future trends. This solution helps businesses in finance, retail, and healthcare make data-driven decisions, optimize resources, and mitigate risks."
+        },
+        {
+          "title": "Fraud Detection & Risk Management",
+          "description": "Using AI-driven anomaly detection and pattern recognition, this solution identifies fraudulent activities in banking, insurance, and e-commerce. It enhances security by analyzing real-time transactions, user behavior, and risk factors."
+        },
+        {
+          "title": "AI-Powered Customer Insights & Personalization",
+          "description": "Enhance customer experience with AI-driven analytics that process user data to personalize recommendations, predict purchasing behavior, and optimize marketing strategies for industries like e-commerce, entertainment, and travel."
+        },
+        {
+          "title": "Healthcare Data Analytics & AI Diagnostics",
+          "description": "Use big data analytics and deep learning models to process medical records, identify disease patterns, and assist doctors with early disease detection, treatment recommendations, and patient monitoring."
+        }
+      ]
+    }
+  },
+  "benefits": {
+    "timestamp": "Tuesday, March 17, 2026 9:34 AM",
+    "title": "Perks and Benefits (Salary Account & Employee Benefits)",
+    "overview": "The organization ensures a well-rounded employee experience by offering financial security, workplace convenience, and employee-friendly perks that support both professional and personal well-being.",
+    "banking_and_financial_benefits": [
+      {
+        "number": 1,
+        "title": "Zero Minimum Balance",
+        "details": ["No minimum balance requirement for hassle-free account maintenance."]
+      },
+      {
+        "number": 2,
+        "title": "Free Passbook & Cheque Book",
+        "details": [
+          "First passbook issued free",
+          "Up to 25 cheque leaves per quarter (basic)",
+          "Unlimited cheque leaves for premium accounts"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Free Alerts & Notifications",
+        "details": ["SMS and WhatsApp alerts (free for higher account categories)"]
+      },
+      {
+        "number": 4,
+        "title": "Locker Rent Concession",
+        "details": [
+          "50% concession for mid-tier accounts",
+          "Up to 100% concession for premium account holders"
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Free Debit Card Benefits",
+        "details": [
+          "100% waiver on first issuance",
+          "Access to premium debit cards (Visa / RuPay variants)"
+        ]
+      },
+      {
+        "number": 6,
+        "title": "ATM Transaction Benefits",
+        "details": [
+          "10 free transactions/month at bank ATMs",
+          "5 free transactions/month at other bank ATMs"
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Insurance Coverage",
+        "details": [
+          "Accidental Death Cover: Up to ₹50 Lakhs",
+          "Permanent Disability: Up to ₹50 Lakhs",
+          "Partial Disability: Up to ₹25 Lakhs",
+          "Air Accident Cover: Up to ₹2 Crores",
+          "Child Education Cover: Up to ₹10 Lakhs"
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Loan & Advance Facilities",
+        "details": [
+          "Salary Advance: Up to 1 month salary or ₹1 Lakh",
+          "Instant Personal Loan: Up to ₹5 Lakhs (based on eligibility)"
+        ]
+      }
+    ],
+    "employee_welfare_and_lifestyle_benefits": [
+      {
+        "number": 9,
+        "title": "Complimentary Meals",
+        "description": "To support employee well-being and convenience, the organization provides:",
+        "items": [
+          "Breakfast",
+          "Lunch",
+          "Dinner",
+          "Tea/Chai at regular intervals"
+        ]
+      },
+      {
+        "number": 10,
+        "title": "Team Outings & Engagement Activities",
+        "details": [
+          "Monthly team outings (up to 2 times a month)",
+          "Fun activities to promote team bonding and a positive work environment"
+        ]
+      },
+      {
+        "number": 11,
+        "title": "Chill Room",
+        "description": "A dedicated relaxation area available for booking based on slot availability. It includes a PS5, indoor games like chess, UNO, etc., and bunk beds for rest and relaxation."
+      },
+      {
+        "number": 12,
+        "title": "Supportive Work Culture",
+        "description": "A collaborative and friendly environment that encourages teamwork, growth, and employee satisfaction."
+      }
+    ],
+    "upcoming_benefits": [
+      {
+        "number": 13,
+        "title": "Provident Fund (PF) Benefits",
+        "details": [
+          "PF facility will be introduced soon for full-time employees",
+          "This will help employees build long-term savings and financial security"
+        ]
+      }
+    ]
+  },
+  "policy_document": {
+    "introduction": {
+      "timestamp": "Tuesday, February 25, 2025 2:20 PM",
+      "1.1_purpose": "The purpose of this policy document is to establish clear guidelines for employee behavior, responsibilities, and the processes within CloudNexus DigiWeb Services Private Limited. It ensures that all staff are aware of the company’s standards and expectations and have the necessary resources to work effectively.",
+      "1.2_scope": "This policy applies to all employees, including full-time, part-time, temporary, contractors, and remote employees. It outlines the company’s expectations and employee obligations while ensuring compliance with legal requirements.",
+      "1.3_company_values_and_mission": "CloudNexus DigiWeb Services Private Limited is committed to innovation, integrity, and collaboration. Our mission is to deliver cutting-edge software solutions that transform businesses while promoting a positive, inclusive, and supportive work environment for our team."
+    },
+    "employment_policies": {
+      "timestamp": "Tuesday, February 25, 2025 2:24 PM",
+      "2.1_hiring_and_recruitment": {
+        "recruitment_process": "All job postings will be advertised internally and externally to provide equal opportunities. Selection is based on qualifications and experience relevant to the role.",
+        "equal_opportunity_employment": "We are committed to equal employment opportunities regardless of race, gender, religion, sexual orientation, or age.",
+        "background_checks": "As part of our recruitment process, all new hires will undergo background checks, including references, criminal checks, and employment history verification."
+      },
+      "2.2_employee_classification": {
+        "full_time_employees": "Employees who work at least 48 hours per week.",
+        "part_time_employees": "Employees who work less than 48 hours per week.",
+        "contractors": "Independent contractors hired for specific projects.",
+        "remote_employees": "Employees authorized to work from locations outside the office, either temporarily or permanently."
+      },
+      "2.3_probation_period": {
+        "duration": "All new employees will undergo a probation period of 3 to 6 months.",
+        "evaluation_criteria": "Performance will be evaluated based on job performance, punctuality, and adherence to company policies during the probation period. At the end of the period, a decision will be made regarding permanent employment."
+      },
+      "2.4_code_of_conduct": {
+        "professional_behavior": "All employees must always act with professionalism and integrity. Respect for colleagues, clients, and stakeholders is mandatory.",
+        "anti_harassment": "Harassment of any form, including but not limited to verbal, physical, or sexual harassment, will not be tolerated.",
+        "dress_code": "While we maintain a casual dress policy, employees are expected to dress appropriately, particularly when meeting clients or attending formal meetings."
+      },
+      "2.5_termination_policy": {
+        "voluntary_resignation": "Employees are required to provide at least four weeks’ notice when resigning.",
+        "involuntary_termination": "The company reserves the right to terminate employment for poor performance, misconduct, or violation of company policies, subject to applicable laws.",
+        "notice_period": "Notice periods may vary depending on the role and the nature of the employment contract."
+      }
+    },
+    "work_hours_and_attendance": {
+      "timestamp": "Tuesday, February 25, 2025 2:33 PM",
+      "3.1_work_hours": {
+        "standard_work_hours": {
+          "day_shift": "Employees are expected to work from 10:30 AM to 7:30 PM, Monday through Friday, unless otherwise stated in their contract.",
+          "night_shift": "Employees assigned to night shifts must adhere to the designated shift timings as per project requirements, which will be communicated in advance."
+        },
+        "project_based_work_hours": "Employees are required to work within the allocated project hours as defined by their respective teams. Adherence to project schedules and deadlines is essential to ensure seamless workflow and timely deliverables.",
+        "flexible_working": "Flexible working arrangements may be considered, subject to manager approval and business requirements. Employees requesting flexibility must ensure that core operational needs and project commitments are met."
+      },
+      "3.2_attendance_and_punctuality": {
+        "expectation": "Employees are expected to be punctual and adhere to their scheduled hours.",
+        "reporting_absence": "If unable to attend work, employees must inform their manager as soon as possible, specifying the reason for the absence."
+      },
+      "3.3_overtime_policy": {
+        "approval_process": "Overtime work must be pre-approved by the manager.",
+        "compensation": "Overtime will be compensated either with additional pay or time off in lieu, as per the applicable labor laws."
+      }
+    },
+    "compensation_and_benefits": {
+      "timestamp": "Tuesday, February 25, 2025 2:42 PM",
+      "4.1_payroll": {
+        "payment_schedule": "Employees will be paid on a bi-weekly or monthly basis, depending on their contract.",
+        "deductions": "Payroll will reflect necessary deductions for taxes, insurance, and other statutory deductions."
+      },
+      "4.2_leave_policies": {
+        "annual_leave": [
+          "Full-time employees are entitled to 18 days of paid annual leave per year.",
+          "Leave requests must be approved in advance to ensure smooth business operations.",
+          "Employees are required to inform and submit leave requests at least one month in advance, except in cases of emergency or special circumstances."
+        ],
+        "sick_leave": [
+          "Employees may avail up to 12 days of sick leave annually.",
+          "A medical certificate is required for absences exceeding 3 consecutive days.",
+          "Sick Leaves are not Paid Leaves."
+        ],
+        "parental_leave": [
+          "Maternity and paternity leave will be granted in accordance with local labor laws and regulations.",
+          "Employees must notify HR and their manager well in advance to facilitate smooth transitions."
+        ],
+        "public_holidays": [
+          "The company observes national public holidays as per the official holiday calendar.",
+          "If employees are required to work on a public holiday, a compensatory leave will be provided."
+        ],
+        "notes": [
+          "Public holiday benefits and paid leaves are only applicable to full-time employees who have successfully completed their probation period.",
+          "Interns and trainees are not eligible for Work From Home (WFH) unless specifically approved under exceptional circumstances.",
+          "Sandwich Leave Cut Policy states that if an employee takes leave immediately before and after a weekend or public holiday, the intervening days will also be counted as leave. This is done to prevent misuse of holidays and ensure fair attendance practices. For example, if an employee applies for leave on Friday and Monday, the Saturday and Sunday in between will also be deducted from the leave balance, making it 4 leave days in total. The policy applies to all employees unless exempted under special cases such as approved medical or emergency leave."
+        ]
+      },
+      "4.3_health_and_wellness_benefits": {
+        "health_insurance": "CloudNexus DigiWeb Services Private Limited provides comprehensive health insurance plans for employees, which may include medical, dental, and vision coverage.",
+        "mental_health_support": "Employees have access to mental health resources, including counseling services.",
+        "wellness_programs": "The company offers wellness programs such as gym memberships or virtual fitness programs."
+      }
+    },
+    "information_security_and_data_protection": {
+      "timestamp": "Tuesday, February 25, 2025 2:52 PM",
+      "5.1_data_privacy": {
+        "handling_sensitive_information": "Employees must handle sensitive company and customer information in accordance with data privacy regulations such as GDPR. Unauthorized sharing of data is strictly prohibited.",
+        "compliance": "Employees must comply with all relevant data protection regulations."
+      },
+      "5.2_cybersecurity": {
+        "password_policies": "Employees are required to use strong passwords and change them regularly. Sharing passwords is strictly prohibited.",
+        "use_of_company_devices": "Company laptops, phones, and other devices must be used responsibly. All software installations must be approved by IT.",
+        "reporting_security_breaches": "Any suspected data breaches or cybersecurity incidents must be reported immediately to the IT department."
+      },
+      "5.3_confidentiality": {
+        "non_disclosure_agreements_ndas": "All employees are required to sign NDAs to protect sensitive company information.",
+        "proprietary_information": "Employees must not disclose or use proprietary information outside the scope of their work."
+      }
+    },
+    "use_of_company_assets": {
+      "timestamp": "Tuesday, February 25, 2025 2:56 PM",
+      "6.1_hardware_and_software_usage": {
+        "guidelines": "Employees must use company hardware (laptops, monitors, phones) and software responsibly. All devices should be locked when unattended.",
+        "software_licensing_compliance": "Employees must only use licensed software approved by IT."
+      },
+      "6.2_internet_and_email_policy": {
+        "appropriate_use": "Internet access and email should be used primarily for work-related purposes. Personal browsing and non-work-related email should be kept to a minimum.",
+        "prohibited_activities": "Illegal downloads, viewing inappropriate content, or sharing sensitive company data is prohibited."
+      },
+      "6.3_bring_your_own_device_byod_policy": {
+        "security_measures": "Employees who use personal devices for work must ensure that their devices are secured with passwords and up-to-date security software.",
+        "access_to_company_networks": "Personal devices may only access company networks through secure VPNs or other approved methods."
+      }
+    },
+    "remote_work_policy": {
+      "timestamp": "Tuesday, February 25, 2025 3:00 PM",
+      "7.1_eligibility": {
+        "criteria": [
+          "Full-time employees who have successfully completed their probation period are eligible for up to 2 days of remote work per week.",
+          "Remote work eligibility is determined based on job role, performance, and business needs.",
+          "Final approval is at the discretion of management, ensuring that operational efficiency and team collaboration are maintained.",
+          "Interns and trainees are not eligible for Work From Home (WFH) unless specifically approved under exceptional circumstances."
+        ],
+        "application_process": [
+          "Employees must submit a formal request for remote work, specifying the preferred days and ensuring alignment with project requirements.",
+          "Approval is subject to manager discretion and will be reviewed periodically based on performance and business priorities.",
+          "Employees are required to inform and submit WFH requests at least one month in advance, except in cases of emergency or special circumstances."
+        ]
+      },
+      "7.2_expectations_and_communication": {
+        "availability": "Remote employees are expected to be available during standard work hours or core business hours.",
+        "communication_tools": "All remote employees must use approved communication tools such as Slack, Microsoft Teams, and email for efficient collaboration."
+      },
+      "7.3_equipment_and_workspace_requirements": {
+        "provision_of_equipment": "The company may provide essential equipment such as laptops or monitors.",
+        "workspace": "Remote employees must ensure that their workspace is safe, ergonomic, and free of distractions."
+      }
+    },
+    "performance_management": {
+      "timestamp": "Tuesday, February 25, 2025 3:07 PM",
+      "8.1_performance_reviews": {
+        "frequency": "Performance reviews will be conducted monthly, quarterly, semi-annually or annually. Informal feedback will be given regularly.",
+        "evaluation_criteria": "Performance will be evaluated based on job role, achievement of objectives, teamwork, and adherence to company policies."
+      },
+      "8.2_training_and_development": {
+        "training_programs": "The company offers various training programs, including workshops, online courses, and certifications.",
+        "skill_development": "Employees are encouraged to develop skills relevant to their job roles, and the company may provide financial assistance for job-related certifications."
+      },
+      "8.3_career_progression": {
+        "opportunities": "The company promotes from within whenever possible. Employees will have access to mentorship programs to facilitate career growth."
+      }
+    },
+    "health_and_safety": {
+      "timestamp": "Tuesday, February 25, 2025 3:10 PM",
+      "9.1_workplace_safety": {
+        "emergency_procedures": "In the event of an emergency, employees must follow the designated evacuation routes and report to the safety officer.",
+        "reporting_hazards": "Employees must immediately report any safety hazards or potential risks to their supervisor or HR."
+      },
+      "9.2_ergonomics": {
+        "ergonomic_support": "The company provides guidance on setting up ergonomic workstations. Employees may request ergonomic equipment such as standing desks or ergonomic chairs.",
+        "remote_workers": "Remote employees must also ensure their work environment is ergonomically sound to prevent injury."
+      }
+    },
+    "social_media_and_public_relations": {
+      "timestamp": "Tuesday, February 25, 2025 3:14 PM",
+      "10.1_social_media_use": {
+        "personal_vs_professional_use": "Employees are expected to exercise discretion when discussing company-related topics on social media. Company-related posts require approval from the PR or marketing team.",
+        "prohibited_actions": "Employees must not post confidential or proprietary information, or disparage the company, clients, or colleagues on social media."
+      },
+      "10.2_media_inquiries": {
+        "designated_spokesperson": "Only designated individuals, such as the BA or PR manager, are authorized to speak with the media on behalf of the company.",
+        "handling_inquiries": "Employees must direct all media inquiries to the communications or PR department."
+      }
+    },
+    "travel_and_expense": {
+      "timestamp": "Tuesday, February 25, 2025 3:17 PM",
+      "11.1_travel_authorization": {
+        "approval_process": "All work-related travel must be pre-approved by the employee’s manager.",
+        "allowed_travel_expenses": "The company covers travel-related expenses such as transportation, accommodation, and meals within specified limits."
+      },
+      "11.2_reimbursement_process": {
+        "expense_claims": "Employees must submit expense claims within 14 days of returning from a trip, including receipts for all expenses (cap: ___).",
+        "required_documentation": "All expense claims must be accompanied by receipts and a detailed description of the business purpose."
+      }
+    },
+    "disciplinary_action": {
+      "timestamp": "Tuesday, February 25, 2025 3:19 PM",
+      "12.1_disciplinary_process": {
+        "procedure": "Disciplinary actions will be initiated in response to misconduct, poor performance, or violations of company policies. The process includes a verbal warning, written warning, and, if necessary, termination.",
+        "types_of_misconduct": "Misconduct may include theft, harassment, discrimination, or insubordination."
+      },
+      "12.2_appeal_process": {
+        "how_to_appeal": "Employees may appeal disciplinary actions by submitting a written request for review to HR within 10 days of receiving a decision."
+      }
+    },
+    "ip_and_copyright": {
+      "timestamp": "Tuesday, February 25, 2025 3:22 PM",
+      "13.1_ownership_of_work": {
+        "company_ownership": "Any code, software, or intellectual property developed during the course of employment is owned by CloudNexus DigiWeb Services Private Limited.",
+        "open_source_contributions": "Employees may contribute to open-source projects with prior approval from management, as long as it does not conflict with their work."
+      },
+      "13.2_use_of_company_ip": {
+        "guidelines": "Employees are prohibited from using company logos, trademarks, or proprietary information without written permission. Misuse of company IP may result in legal action."
+      }
+    },
+    "exit_process": {
+      "timestamp": "Tuesday, February 25, 2025 3:29 PM",
+      "14.1_resignation_procedure": {
+        "notice_period": "Employees must provide at least four weeks’ notice when resigning from the company. A formal resignation letter should be submitted to HR.",
+        "exit_interview": "HR will conduct an exit interview to gather feedback and discuss final employment details."
+      },
+      "14.2_return_of_company_property": {
+        "procedure": "Employees must return all company-issued property, including laptops, phones, and access cards, before their last day.",
+        "deactivation_of_access": "All access to company systems, networks, and data will be terminated on the employee’s last working day."
+      }
+    },
+    "policy_changes_and_updates": {
+      "timestamp": "Tuesday, February 25, 2025 3:32 PM",
+      "15.1_review_process": {
+        "frequency": "The company will review and update this policy document annually or as needed to reflect changes in laws or company practices.",
+        "communication": "Any updates to the policy will be communicated via email and will require employees to acknowledge the changes."
+      },
+      "15.2_employee_acknowledgment": {
+        "acknowledgment": "All employees must sign and return an acknowledgment form confirming they have read and understood the policies outlined in this document."
+      }
+    }
+  },
+  "sop_of_employees": {
+    "timestamp": "Tuesday, February 25, 2025 3:38 PM",
+    "objective": "To establish clear guidelines and expectations for employees to maintain professionalism, efficiency, and alignment with organizational goals.",
+    "1_professional_conduct": {
+      "1.1_code_of_ethics": [
+        "Adhere to the organization's code of conduct, policies, and ethical standards.",
+        "Maintain a respectful and professional demeanour in all interactions, whether with colleagues, clients, or external stakeholders."
+      ],
+      "1.2_attendance_and_punctuality": [
+        "Report on working on time and adhering to the designated working hours.",
+        "Notify your manager in advance of any planned absences or delays."
+      ],
+      "1.3_workplace_etiquette": null
+    }
+  },
+  "freshers_roadmap": {
+    "timestamp": "Tuesday, February 25, 2025 3:53 PM",
+    "title": "Employee Growth and Transition Process (Trainee to Senior...........)",
+    "description": [
+      "This process outlines the journey for a new joiner to grow from a Trainee to a Senior Software Engineer, detailing the skills, experiences, and milestones that must be achieved at each stage.",
+      "The process emphasizes clear performance expectations, skill development, and evaluation to ensure a smooth progression."
+    ]
+  }
+}

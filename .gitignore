@@ -1,0 +1,12 @@
+# Environment secrets
+.env
+.env.*
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Qdrant vector store and uploaded files
+qdrant_db/
+data/uploads/

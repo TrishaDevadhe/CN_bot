@@ -1,0 +1,313 @@
+[
+{
+"year": 2025,
+"mandatory_holidays": [
+{
+"name": "New Year Day",
+"date": "2025-01-01",
+"day": "Wednesday"
+},
+{
+"name": "Sankranti",
+"date": "2025-01-14",
+"day": "Tuesday"
+},
+{
+"name": "Maha Shivaratri",
+"date": "2025-02-26",
+"day": "Wednesday"
+},
+{
+"name": "Holi",
+"date": "2025-03-14",
+"day": "Friday"
+},
+{
+"name": "Id-ul-Fitr",
+"date": "2025-03-31",
+"day": "Monday"
+},
+{
+"name": "May Day",
+"date": "2025-05-01",
+"day": "Thursday"
+},
+{
+"name": "Independence Day",
+"date": "2025-08-15",
+"day": "Friday"
+},
+{
+"name": "Gandhi Jayanthi & Vijaya Dasami",
+"date": "2025-10-02",
+"day": "Thursday"
+},
+{
+"name": "Deepavali",
+"date": "2025-10-20",
+"day": "Monday"
+},
+{
+"name": "Govardhan Pooja",
+"date": "2025-10-22",
+"day": "Wednesday"
+},
+{
+"name": "Christmas Day",
+"date": "2025-12-25",
+"day": "Thursday"
+}
+],
+"optional_holidays": [
+{
+"name": "Lohri",
+"date": "2025-01-13",
+"day": "Monday"
+},
+{
+"name": "Mahavir Jayanti",
+"date": "2025-04-10",
+"day": "Thursday"
+},
+{
+"name": "Tamil New Year",
+"date": "2025-04-14",
+"day": "Monday"
+},
+{
+"name": "Good Friday",
+"date": "2025-04-18",
+"day": "Friday"
+},
+{
+"name": "Ganesh Chaturthi",
+"date": "2025-08-27",
+"day": "Wednesday"
+},
+{
+"name": "Onam & Eid Miladun Nabi",
+"date": "2025-09-05",
+"day": "Friday"
+},
+{
+"name": "Bhai Dooj",
+"date": "2025-10-23",
+"day": "Thursday"
+},
+{
+"name": "Navami",
+"date": "2025-10-01",
+"day": "Wednesday"
+},
+{
+"name": "Chhath Pooja",
+"date": "2025-10-28",
+"day": "Tuesday"
+},
+{
+"name": "Guru Nanak Jayanti",
+"date": "2025-11-05",
+"day": "Wednesday"
+}
+]
+},
+{
+"year": 2026,
+"mandatory_holidays": [
+{
+"name": "New Year Day",
+"date": "2026-01-01",
+"day": "Thursday"
+},
+{
+"name": "Republic Day",
+"date": "2026-01-26",
+"day": "Monday"
+},
+{
+"name": "Holi",
+"date": "2026-03-04",
+"day": "Wednesday"
+},
+{
+"name": "May Day / Labour Day",
+"date": "2026-05-01",
+"day": "Friday"
+},
+{
+"name": "Independence Day",
+"date": "2026-08-15",
+"day": "Saturday"
+},
+{
+"name": "Gandhi Jayanti",
+"date": "2026-10-02",
+"day": "Friday"
+},
+{
+"name": "Dussehra (Vijaya Dashami)",
+"date": "2026-10-20",
+"day": "Tuesday"
+},
+{
+"name": "Diwali",
+"date": "2026-11-08",
+"day": "Sunday"
+},
+{
+"name": "Christmas Day",
+"date": "2026-12-25",
+"day": "Friday"
+}
+],
+"optional_holidays": [
+{
+"name": "Makar Sankranti / Pongal",
+"date": "2026-01-14",
+"day": "Wednesday"
+},
+{
+"name": "Maha Shivaratri",
+"date": "2026-02-15",
+"day": "Sunday"
+},
+{
+"name": "Eid-ul-Fitr",
+"date": "2026-03-20",
+"day": "Friday"
+},
+{
+"name": "Good Friday",
+"date": "2026-04-03",
+"day": "Friday"
+},
+{
+"name": "Raksha Bandhan",
+"date": "2026-08-28",
+"day": "Friday"
+},
+{
+"name": "Onam",
+"date": "2026-08-26",
+"day": "Wednesday"
+},
+{
+"name": "Ganesh Chaturthi",
+"date": "2026-09-14",
+"day": "Monday"
+},
+{
+"name": "Govardhan Pooja",
+"date": "2026-11-09",
+"day": "Monday"
+},
+{
+"name": "Bhai Dooj",
+"date": "2026-11-11",
+"day": "Wednesday"
+},
+{
+"name": "Guru Nanak Jayanti",
+"date": "2026-11-24",
+"day": "Tuesday"
+}
+]
+},
+{
+"year": 2027,
+"mandatory_holidays": [
+{
+"name": "New Year",
+"date": "2027-01-01",
+"day": "Friday"
+},
+{
+"name": "Republic Day",
+"date": "2027-01-26",
+"day": "Tuesday"
+},
+{
+"name": "Holi",
+"date": "2027-03-22",
+"day": "Monday"
+},
+{
+"name": "May Day/Labour Day",
+"date": "2027-05-01",
+"day": "Saturday"
+},
+{
+"name": "Independence Day",
+"date": "2027-08-15",
+"day": "Sunday"
+},
+{
+"name": "Gandhi Jayanti",
+"date": "2027-10-02",
+"day": "Saturday"
+},
+{
+"name": "Diwali",
+"date": "2027-10-29",
+"day": "Friday"
+},
+{
+"name": "Christmas Day",
+"date": "2027-12-25",
+"day": "Saturday"
+}
+],
+"optional_holidays": [
+{
+"name": "Makar Sanskranti/ Pongal",
+"date": "2027-01-15",
+"day": "Friday"
+},
+{
+"name": "Maha Srivaratri",
+"date": "2026-03-06",
+"day": "Saturday"
+},
+{
+"name": "Eid-ul-Fitr",
+"date": "2027-03-10",
+"day": "Wednesday"
+},
+{
+"name": "Good Friday",
+"date": "2027-03-26",
+"day": "Friday"
+},
+{
+"name": "Raksha Bandhan",
+"date": "2027-08-17",
+"day": "Tuesday"
+},
+{
+"name": "Ganesh Chaturthi",
+"date": "2027-09-04",
+"day": "Saturday"
+},
+{
+"name": "Onam",
+"date": "2027-09-12",
+"day": "Sunday"
+},
+{
+"name": "Govardhan Pooja",
+"date": "2027-10-30",
+"day": "Saturday"
+},
+{
+"name": "Bhai Dooj",
+"date": "2027-10-31",
+"day": "Sunday"
+},
+{
+"name": "Guru Nanak Jayanti",
+"date": "2027-11-14",
+"day": "Sunday"
+}
+]
+}
+]

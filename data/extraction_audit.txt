@@ -1,0 +1,308 @@
+========== EXTRACTION AUDIT ==========
+
+Total output records: 43
+Identified names: 22
+Missing names: 21
+
+========== RECORD DETAILS ==========
+
+Record 1
+Name: Sakshi Ughade
+Designation: HR Executive
+Department: 
+Skills found: 1
+Introduction found: True
+
+Record 2
+Name: Sajal Rajput
+Designation: RevOps Intern
+Department: 
+Skills found: 1
+Introduction found: True
+
+Record 3
+Name: Aashi Sharma
+Designation: Business Development Associative Trainee
+Department: 
+Skills found: 2
+Introduction found: True
+
+Record 4
+Name: Soumya Saxena
+Designation: BDA Trainee
+Department: 
+Skills found: 2
+Introduction found: True
+
+Record 5
+Name: Know Your Team
+Designation: Ariba Team Lead-  Associate DevOps Engineer 2
+Department: Ariba Team
+Skills found: 1
+Introduction found: True
+
+Record 6
+Name: Containerization	Docker
+Designation: Associate DevOps Engineer 1
+Department: DevOps
+Skills found: 6
+Introduction found: True
+
+Record 7
+Name: Nitin Sarathe
+Designation: Associate DevOps Engineer – DevOps Department
+Department: DevOps
+Skills found: 9
+Introduction found: True
+
+Record 8
+Name: - Saurabh Patle
+Designation: Associate DevOps Engineer Intern
+Department: 
+Skills found: 6
+Introduction found: True
+
+Record 9
+Name: - Naresh Kose
+Designation: - Development Lead – Software Development Engineer 3
+Department: 
+Skills found: 12
+Introduction found: True
+
+Record 10
+Name: - Bhumi Singh
+Designation: - Software Development Engineer (SDE-1)
+Department: 
+Skills found: 8
+Introduction found: True
+
+Record 11
+Name: - Vasu Sethiya
+Designation: - Software Development Engineer 1
+Department: 
+Skills found: 11
+Introduction found: True
+
+Record 12
+Name: - Affan Ahmad
+Designation: - Software Development Engineer 1
+Department: 
+Skills found: 13
+Introduction found: True
+
+Record 13
+Name: - Talib
+Designation: - Software Development Engineer 1
+Department: 
+Skills found: 13
+Introduction found: True
+
+Record 14
+Name: - Anshika Sarathe
+Designation: - Software Development Engineer 1
+Department: 
+Skills found: 10
+Introduction found: True
+
+Record 15
+Name: - Raunak Dhanotiya
+Designation: - Software Development Engineer 1
+Department: 
+Skills found: 6
+Introduction found: True
+
+Record 16
+Name: - Aditya Kumar
+Designation: - Software Engineer 1
+Department: 
+Skills found: 8
+Introduction found: True
+
+Record 17
+Name: - Kishan Singh
+Designation: - Software Development Engineer
+Department: 
+Skills found: 4
+Introduction found: True
+
+Record 18
+Name: - Azan khan
+Designation: -  Software Development Engineer intern
+Department: 
+Skills found: 7
+Introduction found: True
+
+Record 19
+Name: - Sahil Gupta
+Designation: - Software Development Engineer intern
+Department: 
+Skills found: 9
+Introduction found: True
+
+Record 20
+Name: Vimlesh Tiwari
+Designation: Data Engineer Intern
+Department: Data
+Skills found: 9
+Introduction found: True
+
+Record 21
+Name: Bhoomi Dubey
+Designation: Associate Data Engineer  Intern
+Department: 
+Skills found: 19
+Introduction found: True
+
+Record 22
+Name: Vaishnavi Singh
+Designation: Associate Data Engineer
+Department: 
+Skills found: 19
+Introduction found: True
+
+Record 23
+Name:Kaustubh Singh
+Designation: Founder & CEO
+Department: Founder’s Office
+Skills found: 0
+Introduction found: False
+
+Record 24
+Name:Yash
+Designation: Chief Technology Officer (CTO)
+Department: Founder’s Office
+Skills found: 2
+Introduction found: True
+
+Record 25
+Name:Aryan Patel
+Designation: RevOps
+Department: Revenue Operations
+Skills found: 0
+Introduction found: True
+
+Record 26
+Name:Satyam Tiwari
+Designation: Revenue Operations (RevOps)
+Department: Founder’s Office
+Skills found: 0
+Introduction found: True
+
+Record 27
+Name:Aryan Patel
+Designation: Revenue Operations (RevOps)
+Department: 
+Skills found: 0
+Introduction found: True
+
+Record 28
+Name:Ritu Waghmare
+Designation: Revenue Operations (RevOps)
+Department: 
+Skills found: 0
+Introduction found: True
+
+Record 29
+Name:Satyam Tiwari
+Designation: Revenue Operations (RevOps)
+Department: 
+Skills found: 0
+Introduction found: True
+
+Record 30
+Name: MISSING
+Designation: Sales and Marketing Intern
+Department: 
+Skills found: 1
+Introduction found: True
+
+Record 31
+Name: MISSING
+Designation: Business Development Associate Trainee
+Department: 
+Skills found: 1
+Introduction found: True
+
+Record 32
+Name: MISSING
+Designation: Associate DevOps Engineer – Ariba
+Department: Ariba Team
+Skills found: 5
+Introduction found: True
+
+Record 33
+Name: MISSING
+Designation: Associate DevOps Engineer – 1
+Department: Ariba
+Skills found: 12
+Introduction found: True
+
+Record 34
+Name: MISSING
+Designation: Associate DevOps Engineer – 1
+Department: Ariba Team
+Skills found: 6
+Introduction found: True
+
+Record 35
+Name: MISSING
+Designation: Associate DevOps Engineer 1
+Department: Ariba
+Skills found: 5
+Introduction found: True
+
+Record 36
+Name: MISSING
+Designation: Associate DevOps Engineer 1
+Department: Ariba
+Skills found: 8
+Introduction found: True
+
+Record 37
+Name: MISSING
+Designation: Associate DevOps Engineer 1
+Department: DevOps
+Skills found: 9
+Introduction found: True
+
+Record 38
+Name: MISSING
+Designation: - Software Development Engineer (SDE-2)
+Department: 
+Skills found: 8
+Introduction found: True
+
+Record 39
+Name: MISSING
+Designation: Associate Data Engineer- 1
+Department: 
+Skills found: 13
+Introduction found: True
+
+Record 40
+Name: MISSING
+Designation: Associate Data Engineer- 1
+Department: 
+Skills found: 10
+Introduction found: True
+
+Record 41
+Name: MISSING
+Designation: Associate Data Engineer- 1
+Department: 
+Skills found: 12
+Introduction found: True
+
+Record 42
+Name: MISSING
+Designation: Associate Data Engineer-1
+Department: 
+Skills found: 12
+Introduction found: True
+
+Record 43
+Name: MISSING
+Designation: Associate Data Engineer Intern
+Department: 
+Skills found: 19
+Introduction found: True

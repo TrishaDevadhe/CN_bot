@@ -1,0 +1,252 @@
+{
+"job_descriptions": [
+{
+"role": "Java Script FS",
+"programming_languages": [
+"JavaScript (ES6+)"
+],
+"source_file": "JD_dev1.png",
+"categories": {
+"frontend": [
+"React.js",
+"MERN stack",
+"Angular",
+"MEAN stack",
+"HTML5",
+"CSS3",
+"JavaScript (ES6+)",
+"Redux",
+"Context API",
+"RxJS",
+"NgRx",
+"Responsive design frameworks",
+"Bootstrap",
+"Tailwind CSS",
+"Material UI",
+"Webpack",
+"Babel"
+],
+"backend": [
+"Node.js",
+"Express.js",
+"RESTful APIs",
+"GraphQL (optional)",
+"JWT",
+"OAuth2 for authentication",
+"Socket.IO (for real-time features)"
+],
+"devops_tools": [
+"Git",
+"GitHub",
+"GitLab",
+"Bitbucket",
+"Docker",
+"Docker Compose",
+"CI/CD tools",
+"Jenkins",
+"GitHub Actions",
+"GitLab CI",
+"Postman",
+"Swagger (API testing/documentation)",
+"Nginx",
+"PM2 for deployment"
+],
+"project_management_tools": [
+"Agile/Scrum methodologies",
+"Jira",
+"Trello",
+"Asana",
+"Confluence",
+"Notion",
+"Markdown"
+],
+"testing_qa": [
+"Pytest",
+"unittest",
+"Jest",
+"Mocha",
+"Cypress",
+"Postman",
+"Swagger",
+"Insomnia",
+"Black",
+"Flake8",
+"ESLint",
+"Prettier"
+],
+"database": [
+"MongoDB (Mongoose ODM)",
+"NoSQL data modeling",
+"Redis (caching)"
+]
+}
+},
+{
+"role": "Python FS",
+"programming_languages": [
+"Python 3.x"
+],
+"source_file": "JD_dev1.png",
+"categories": {
+"frontend": [
+"React.js",
+"Vue.js",
+"Angular",
+"Redux",
+"Context API",
+"Vuex",
+"Webpack",
+"Vite",
+"Babel",
+"Bootstrap",
+"Tailwind CSS",
+"Material UI"
+],
+"backend": [
+"Python 3.x",
+"Django",
+"Flask",
+"FastAPI",
+"Django ORM",
+"SQLAlchemy",
+"RESTful APIs",
+"OpenAPI",
+"Swagger",
+"JWT",
+"OAuth2",
+"Django Allauth"
+],
+"devops_tools": [
+"Git",
+"GitHub",
+"GitLab",
+"Bitbucket",
+"Jenkins",
+"GitHub Actions",
+"GitLab CI/CD",
+"Docker",
+"Docker Compose",
+"Nginx",
+"Gunicorn",
+"uWSGI",
+"AWS (EC2, S3, RDS)",
+"Azure",
+"GCP"
+],
+"project_management_tools": [
+"Agile/Scrum methodologies",
+"Jira",
+"Trello",
+"Asana",
+"Confluence",
+"Notion",
+"Markdown"
+],
+"testing_qa": [
+"Pytest",
+"unittest",
+"Jest",
+"Mocha",
+"Cypress",
+"Postman",
+"Swagger",
+"Insomnia",
+"Black",
+"Flake8",
+"ESLint",
+"Prettier"
+],
+"database": [
+"PostgreSQL",
+"MySQL",
+"MongoDB",
+"Redis",
+"Caching and Query Optimization"
+]
+}
+},
+{
+"role": "JAVA FS",
+"programming_languages": [
+"Java (8+ or 11+)"
+],
+"source_file": "JD_dev2.png",
+"categories": {
+"frontend": [
+"React.js",
+"Vue.js",
+"Angular",
+"Redux",
+"Context API",
+"Vuex",
+"Webpack",
+"Vite",
+"Babel",
+"Bootstrap",
+"Tailwind CSS",
+"Material UI"
+],
+"backend": [
+"Java (8+ or 11+)",
+"Spring Boot",
+"Spring MVC",
+"Spring Data JPA",
+"RESTful Web Services",
+"Hibernate/JPA",
+"Microservices architecture",
+"Maven",
+"Gradle",
+"JUnit",
+"Mockito (unit testing)"
+],
+"devops_tools": [
+"Git",
+"GitHub",
+"GitLab",
+"Bitbucket",
+"Jenkins",
+"GitHub Actions",
+"GitLab CI/CD",
+"Docker",
+"Docker Compose",
+"Nginx",
+"Gunicorn",
+"uWSGI",
+"AWS (EC2, S3, RDS)",
+"Azure",
+"GCP"
+],
+"project_management_tools": [
+"Agile/Scrum methodologies",
+"Jira",
+"Trello",
+"Asana",
+"Confluence",
+"Notion",
+"Markdown"
+],
+"testing_qa": [
+"Pytest",
+"unittest",
+"Jest",
+"Mocha",
+"Cypress",
+"Postman",
+"Swagger",
+"Insomnia",
+"Black",
+"Flake8",
+"ESLint",
+"Prettier"
+],
+"database": [
+"PostgreSQL",
+"MySQL",
+"MongoDB",
+"Redis",
+"Caching and Query Optimization"
+]
+}
+}
+]
+}

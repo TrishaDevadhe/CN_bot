@@ -1,0 +1,642 @@
+{
+    "employee_directory": [
+        {
+            "name": "Sakshi Ughade",
+            "designation": "HR Executive",
+            "department": "",
+            "skills": [
+                "Communication"
+            ],
+            "professional_introduction": "I’m currently working as an HR Executive, responsible for managing end-to-end HR operations, including talent acquisition, recruitment, onboarding, employee engagement, attendance management, payroll coordination, and performance management. Along with HR responsibilities, I also handle office administration and operational activities, ensuring smooth day-to-day office functioning, workplace coordination, resource management, and employee support. My role involves coordinating with different teams, addressing employee queries, implementing HR policies, maintaining employee records, and overseeing administrative tasks. I enjoy taking ownership of responsibilities, managing multiple tasks efficiently, and ensuring a productive and well-organized work environment. I take pride in my communication, coordination, problem-solving, and management skills. Sajal Rajput"
+        },
+        {
+            "name": "Sajal Rajput",
+            "designation": "RevOps Intern",
+            "department": "",
+            "skills": [
+                "Communication"
+            ],
+            "professional_introduction": "I am Currently working as a Revenue Operations (RevOps) Intern, with an understanding of revenue management, business operations, and coordination. Skilled in time management, communication, teamwork, problem-solving, and multitasking. A quick learner with a helpful and positive attitude, strong organizational skills, and the ability to adapt to new challenges. Capable of managing responsibilities efficiently, coordinating with team members, maintaining professional relationships, and contributing towards organizational goals. Always eager to learn new skills and improve professionally. Sanskriti Biswas • Designation: Business Development Associate Trainee • Date of Birth: 03 November 2004 • Joining Date: 02 December 2026 • Office Location: Bhopal • Contact: 8817212668 Key Skills & Expertise • Business Development & Client Relationship Management • Effective Verbal and Written Communication • Market Research and Business Analysis • Lead Generation and Client Acquisition • Analytical Thinking and Problem-Solving • Team Collaboration and Coordination • Adaptability and Time Management • Understanding of IT Services and Technology Domains • Financial Modelling and Valuation – Foundational Knowledge"
+        },
+        {
+            "name": "Aashi Sharma",
+            "designation": "Business Development Associative Trainee",
+            "department": "",
+            "skills": [
+                "Leadership",
+                "Communication"
+            ],
+            "professional_introduction": "I am a BBA student specializing in Human Resources and Marketing. I am a motivated, responsible, and quick-learning individual with a strong interest in communication, business development, and professional growth. I have internship experience in HR and Recruitment at Job Update India, where I gained practical exposure to candidate sourcing, resume screening, telephonic interviews, interview coordination, and team coordination. I am adaptable, eager to learn new skills, and committed to improving my professional abilities while contributing positively to the organization's growth."
+        },
+        {
+            "name": "Soumya Saxena",
+            "designation": "BDA Trainee",
+            "department": "",
+            "skills": [
+                "Leadership",
+                "Communication"
+            ],
+            "professional_introduction": "I’m Soumya Saxena, joining the team as a Business Development Associate. I’m currently in my final BBA at Sage University here in Bhopal, and over the past year, I’ve gained hands on experience in client outreach, business development and HR roles. I love connecting with people, helping in organisational growth, and getting things done effectively and efficiency. I’m looking forward to helping bring in new opportunities and building strong client relationships alongside you all. Ariba Monday, March 16, 2026 4:03 PM Know Your Team 👤 Saurabh Thakur"
+        },
+        {
+            "name": "Know Your Team",
+            "designation": "Ariba Team Lead-  Associate DevOps Engineer 2",
+            "department": "Ariba Team",
+            "skills": [
+                "DevOps"
+            ],
+            "professional_introduction": "DevOps & Cloud Engineering\tDevOps Architecture, CI/CD Pipeline Design, Cloud Infrastructure Management Hey this side saurabh I have total 1+ years of experience working as a devops and cloud engineer"
+        },
+        {
+            "name": "Containerization\tDocker",
+            "designation": "Associate DevOps Engineer 1",
+            "department": "DevOps",
+            "skills": [
+                "AWS",
+                "Azure",
+                "GCP",
+                "Kubernetes",
+                "React",
+                "DevOps"
+            ],
+            "professional_introduction": "DevOps Tools & Practices\tCI/CD, Kubernetes, Terraform, DevSecOps"
+        },
+        {
+            "name": "Nitin Sarathe",
+            "designation": "Associate DevOps Engineer – DevOps Department",
+            "department": "DevOps",
+            "skills": [
+                "Java",
+                "JavaScript",
+                "SQL",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "Git",
+                "GitHub",
+                "DevOps"
+            ],
+            "professional_introduction": "DevOps Practices\tDevOps Fundamentals, CI/CD Pipelines, GitOps, Cloud Migration (AWS to OCI) CI/CD & Automation\tJenkins, GitHub Actions, Argo CD Cloud Platform\tAWS Fundamentals, OCI Fundamentals, Firebase (Basics) Monitoring & Deployment\tDatadog, Grafana, Prometheus, Monitoring & Deployment Practices Backend Technologies\tSpring Boot, Spring MVC, Spring Security, Spring Data JPA, REST APIs Developer Tools\tGit, GitHub, IntelliJ IDEA, VS Code, Postman, Docker, Kubernetes, Swagger Core Concepts\tData Structures & Algorithms, OOP, Microservices Architecture, Clean Code, Debugging Hi, I'm Raj, working as an Associate DevOps Engineer with hands-on experience in cloud infrastructure, automation, and CI/CD workflows. Recently, I have been focused on migrating workloads from AWS to OCI, using Terraform, OpenTofu, and env0 to build and manage infrastructure as code cleanly and reliably. Day to day, I work with Docker, Kubernetes, Git, Jenkins, GitHub Actions, and Argo CD across AWS, OCI, and Firebase, using Datadog, Grafana, and Prometheus to monitor cluster and app health. My background in Java, Spring Boot, and MySQL helps me work closely with Spring Boot microservices - making them more secure, reliable under heavy traffic, and cost-efficient to keep AWS bills low."
+        },
+        {
+            "name": "- Saurabh Patle",
+            "designation": "Associate DevOps Engineer Intern",
+            "department": "",
+            "skills": [
+                "SQL",
+                "AWS",
+                "Azure",
+                "Git",
+                "GitHub",
+                "DevOps"
+            ],
+            "professional_introduction": "CI/CD Tools & Automation\tGitHub Actions, CI/CD Pipelines Cybersecurity & DevSecOps\tSecurity Detection Engineering, Threat Detection, Security Log Analysis Security Operations\tIncident Investigation, Detection Automation, Security Validation Security Tools & Platforms\tAzure DevOps, Azure Data Explorer (Kusto/KQL), AttackBot, AURA I am working as an Associate DevOps Engineer with a strong interest in cloud technologies, infrastructure automation, cybersecurity, and modern DevOps practices. I have hands-on experience with AWS, Linux, Windows, Git, GitHub, GitHub Actions, CI/CD pipelines, and monitoring and security tools such as Prometheus, Grafana, Trivy, and SonarQube. Currently, I am working in Security Detection Engineering and DevSecOps, focusing on threat detection, security log analysis, incident investigation, detection automation, and security validation using Azure DevOps, Azure Data Explorer (Kusto/KQL), AttackBot, AURA, and GitHub Copilot. I am passionate about automating workflows, strengthening security practices, and building secure, scalable, reliable, and production-ready solutions while continuously expanding my technical expertise. Please refer to the link below for a better view of the CN Founder’s Office members:-"
+        },
+        {
+            "name": "- Naresh Kose",
+            "designation": "- Development Lead – Software Development Engineer 3",
+            "department": "",
+            "skills": [
+                "Python",
+                "Java",
+                "JavaScript",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Docker",
+                "Kubernetes",
+                "React",
+                "Node.js",
+                "Git",
+                "DevOps"
+            ],
+            "professional_introduction": "I am a passionate technologist currently working as a Team Lead with the Beyonders Team, where I focus on building scalable solutions, mentoring team members, and driving innovation. My mindset is strongly shaped by my passion for travelling, which has helped me develop adaptability, a broader perspective, and the ability to embrace new challenges. Exploring diverse places and cultures has reinforced my belief in continuous learning, flexibility, and striving for excellence. From discovering new destinations to leading technology initiatives, I have cultivated a balance between strategic thinking and hands-on problem-solving. I enjoy exploring emerging technologies, collaborating with high-performing teams, and building impactful solutions that contribute to organizational growth. 🤵 Naresh Kose"
+        },
+        {
+            "name": "- Bhumi Singh",
+            "designation": "- Software Development Engineer (SDE-1)",
+            "department": "",
+            "skills": [
+                "Python",
+                "JavaScript",
+                "SQL",
+                "React",
+                "Node.js",
+                "Git",
+                "Django",
+                "DevOps"
+            ],
+            "professional_introduction": "Full Stack Developer with experience in frontend as well as backend development. I have worked with technologies like React.js and Angular for building user interfaces, and Node.js and Python (FastAPI, Django) for backend development. Databases -working with databases such as MySQL, PostgreSQL, and MongoDB. I am comfortable building end-to-end applications, handling APIs, and working with both SQL and NoSQL databases. 🤵 Bhumi Singh"
+        },
+        {
+            "name": "- Vasu Sethiya",
+            "designation": "- Software Development Engineer 1",
+            "department": "",
+            "skills": [
+                "Java",
+                "JavaScript",
+                "TypeScript",
+                "SQL",
+                "HTML",
+                "CSS",
+                "AWS",
+                "Docker",
+                "React",
+                "Git",
+                "DevOps"
+            ],
+            "professional_introduction": "Hi, my name is Bhumi Singh. I am a Java full-stack developer with hands-on experience in building scalable and efficient applications. I have worked as a Backend Developer Intern at Cloud Nexus, where I developed and maintained backend services and APIs, and collaborated on full-stack projects. My core expertise lies in Java, Spring Boot, Microservices, and REST APIs, where I focus on building secure and high-performance backend systems. On the frontend side, I work with React, Angular ,HTML, and CSS to create responsive and user-friendly interfaces. I am also experienced in working with databases like MySQL and MongoDB, and have hands-on exposure to Docker and AWS for application deployment. Additionally, I have built projects like a Medical Job Portal and an AI-powered Assessment System, where I implemented scalable architecture, role-based access control, and efficient data handling. 🤵 Vasu Sethiya"
+        },
+        {
+            "name": "- Affan Ahmad",
+            "designation": "- Software Development Engineer 1",
+            "department": "",
+            "skills": [
+                "Python",
+                "Java",
+                "JavaScript",
+                "C++",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "React",
+                "Node.js",
+                "Git",
+                "GitHub",
+                "Communication",
+                "DevOps"
+            ],
+            "professional_introduction": "I am an enthusiastic and dedicated software developer with a strong focus on backend development using Java and Spring Boot. I have hands-on experience in building scalable applications, designing REST APIs, and working with modern architectures like microservices and event-driven systems. Through my practical experience, including my role as an SDE Intern, I have worked on developing backend services, optimizing database performance, and deploying applications using AWS and Docker. I am comfortable working with both relational and NoSQL databases and have experience integrating messaging systems like Kafka for asynchronous communication. I am a quick learner who adapts easily to new technologies and enjoys solving real-world problems through code. I continuously explore modern tools, frameworks, and best practices to improve my development skills. Along with technical expertise, I value teamwork, clean coding practices, and building efficient, maintainable systems. 🤵 Affan Ahmad"
+        },
+        {
+            "name": "- Talib",
+            "designation": "- Software Development Engineer 1",
+            "department": "",
+            "skills": [
+                "Java",
+                "JavaScript",
+                "SQL",
+                "CSS",
+                "AWS",
+                "Azure",
+                "Docker",
+                "Kubernetes",
+                "React",
+                "Git",
+                "GitHub",
+                "Agile",
+                "DevOps"
+            ],
+            "professional_introduction": "Hi, I am Affan Ahmad. I have  hands-on experience in full stack and backend development, currently working as a Full Stack Developer Intern at CloudNexus. In this role, I have been supporting BNY (Bank of New York) applications, where I worked on services like rest-collateral-service, general-stats-service, SwiftMessageProcessor, and gcl-trade-processor. My work involves using Java, Spring Boot, Angular, Splunk, GitLab, and CI/CD pipelines to develop features, resolve production issues, and support enterprise-level applications. I have strong knowledge of Java, Spring Boot Microservices, REST APIs, Apache Kafka, MySQL, PostgreSQL, and MongoDB. I am comfortable working on both backend and frontend technologies, and I enjoy building scalable, secure, and maintainable applications. Along with development, I also have experience in production support, debugging, log analysis, and deployment workflows. To strengthen my technical foundation, I earned the Oracle Certified Foundations Associate certification with 95%, and I have also completed certifications in Programming in Java and Spring Boot Microservices. These certifications have helped me improve my understanding of core Java concepts, backend architecture, and enterprise application development. I am passionate about learning new technologies, solving real-world problems, and contributing to impactful software projects. My goal is to grow as a Java Full Stack / Backend Developer and work on systems that are reliable, scalable, and business-focused. 🤵Talib"
+        },
+        {
+            "name": "- Anshika Sarathe",
+            "designation": "- Software Development Engineer 1",
+            "department": "",
+            "skills": [
+                "Java",
+                "JavaScript",
+                "SQL",
+                "HTML",
+                "CSS",
+                "AWS",
+                "Docker",
+                "React",
+                "Git",
+                "GitHub"
+            ],
+            "professional_introduction": "Hi, I am Talib,  a full stack java developer with focus  in developing  applications using Java and cloud technologies. My core technical expertise includes Java, Spring Boot, Microservices, REST APIs and Nodejs where I design and develop scalable backend services and distributed systems. On the frontend side, I am working with  React and Nextjs to build responsive and user-friendly interfaces. For databases, I am comfortable working with SQL, PostgreSQL and MongoDB, where I handle data modeling, query optimization, and database integration with backend services. 🤵Anshika Sarathe"
+        },
+        {
+            "name": "- Raunak Dhanotiya",
+            "designation": "- Software Development Engineer 1",
+            "department": "",
+            "skills": [
+                "Java",
+                "SQL",
+                "Git",
+                "GitHub",
+                "Agile",
+                "DevOps"
+            ],
+            "professional_introduction": "Java Developer with experience in building scalable web applications, RESTful APIs, and microservices using Java, Spring Boot, Hibernate, and SQL. Skilled in backend development, debugging, version control, and Agile methodologies. Strong understanding of OOP, MVC architecture, Data Structures, and design patterns. Experience working on loan management systems and e-commerce platforms with full CRUD functionality and database integration. 🤵Raunak Dhanotiya"
+        },
+        {
+            "name": "- Aditya Kumar",
+            "designation": "- Software Engineer 1",
+            "department": "",
+            "skills": [
+                "Java",
+                "JavaScript",
+                "SQL",
+                "HTML",
+                "CSS",
+                "React",
+                "Git",
+                "GitHub"
+            ],
+            "professional_introduction": "Full Stack Developer with strong expertise in building scalable, end-to-end web applications. Proficient in developing dynamic user interfaces using React.js and designing robust backend systems with Spring Boot and Java. Experienced in handling complex projects, ensuring seamless API integration, and maintaining efficient database management. Aditya Kumar"
+        },
+        {
+            "name": "- Kishan Singh",
+            "designation": "- Software Development Engineer",
+            "department": "",
+            "skills": [
+                "Python",
+                "Java",
+                "JavaScript",
+                "React"
+            ],
+            "professional_introduction": "I am a technology-driven Software Development Engineer passionate about building scalable applications, engineering efficient solutions, and exploring emerging technologies. My professional interests span across Java, Spring Boot, React, RESTful APIs, cloud computing, and modern software engineering practices. I enjoy tackling complex challenges, understanding system architecture, and transforming ideas into reliable, user-focused applications. Beyond technology, I have a keen interest in travelling, exploring new destinations, and experiencing different cultures. These experiences have shaped my adaptability, broadened my perspective, and strengthened my curiosity to learn and grow. I believe in continuous improvement, meaningful collaboration, and staying ahead in an ever-evolving tech landscape while creating solutions that make a real difference. Kishan Singh"
+        },
+        {
+            "name": "- Azan khan",
+            "designation": "-  Software Development Engineer intern",
+            "department": "",
+            "skills": [
+                "Java",
+                "JavaScript",
+                "SQL",
+                "AWS",
+                "Docker",
+                "React",
+                "Git"
+            ],
+            "professional_introduction": "I am a passionate Software Development Engineer with a strong foundation in Java, JavaScript, SQL, and backend development. I specialize in developing scalable and efficient software applications using Java, Spring Boot, React, and RESTful APIs. I have practical experience in backend development, database management, Spring Security, JWT Authentication, and Microservices Architecture. I also have hands-on exposure to AWS cloud services, including EC2, S3, Lambda, API Gateway, and RDS, along with Docker for containerization and application deployment. I am continuously learning and improving my technical skills to build secure, reliable, and high-performance applications. I enjoy solving technical challenges, exploring new technologies, and developing innovative software solutions. Azan Khan"
+        },
+        {
+            "name": " Sahil Gupta",
+            "designation": "- Software Development Engineer intern",
+            "department": "",
+            "skills": [
+                "Python",
+                "Java",
+                "JavaScript",
+                "AWS",
+                "Docker",
+                "React",
+                "Node.js",
+                "Git",
+                "GitHub"
+            ],
+            "professional_introduction": "I am a passionate Computer Science professional currently working as a Java Full-Stack Intern at CloudNexus, where I focus on developing scalable applications, building backend solutions, and exploring modern technologies. With a strong foundation in software development, I enjoy turning ideas into practical solutions and continuously improving my technical skills. My journey in technology has helped me develop a problem-solving mindset, adaptability, and a strong passion for continuous learning. I enjoy working with technologies such as Java, Spring Boot, JavaScript, React, Node.js, and databases, while exploring new tools and frameworks to expand my knowledge. From developing full-stack applications to working on backend systems and exploring software testing, I strive to balance theoretical understanding with hands-on implementation. I enjoy collaborating with teams, taking on new challenges, exploring emerging technologies, and contributing to solutions that create meaningful impact. Eternals Monday, March 16, 2026 4:03 PM 🤵Sahil Gupta"
+        },
+        {
+            "name": "Vimlesh Tiwari",
+            "designation": "Data Engineer Intern",
+            "department": "Data",
+            "skills": [
+                "Python",
+                "SQL",
+                "AWS",
+                "Git",
+                "Snowflake",
+                "Databricks",
+                "ETL",
+                "Agile",
+                "Data Engineering"
+            ],
+            "professional_introduction": "Data Engineering & Warehousing\tETL Pipeline Development & Refactoring, Dimensional & Fact Data Modeling, Amazon Redshift, Snowflake, Databricks Cloud & Serverless Technologies\tAWS (S3, AWS Glue, AWS Lambda) Testing & Collaboration\tData Validation & QA/Dev Environment Testing, Git Merge Requests & Code Review Resolution, Agile Delivery & Cross-Team Collaboration I’m a data engineer currently working as an Intern in Cloud Nexus, where I focus on building reliable ETL pipelines and scalable warehouse models. From developing Redshift DDLs and refactoring Python load scripts for the data pipelines I’ve learned to combine structured problem-solving with a hands-on approach to solve real data challenges. I enjoy learning new things, working with strong teams, and building data solutions that make a meaningful impact on the organization's growth."
+        },
+        {
+            "name": "Bhoomi Dubey",
+            "designation": "Associate Data Engineer  Intern",
+            "department": "",
+            "skills": [
+                "Python",
+                "SQL",
+                "Machine Learning",
+                "Power BI",
+                "Tableau",
+                "AWS",
+                "Azure",
+                "Docker",
+                "Pandas",
+                "NumPy",
+                "Git",
+                "GitHub",
+                "Snowflake",
+                "Databricks",
+                "Apache Spark",
+                "Airflow",
+                "ETL",
+                "Data Engineering",
+                "DevOps"
+            ],
+            "professional_introduction": "Data Engineering & ETL\tData Pipelines, Data Ingestion, Data Processing, Data Transformation, Data Validation Cloud Platforms\tMicrosoft Azure (Function App, Blob Storage, ADLS Gen2), AWS (S3, EC2, IAM, AWS Glue) Azure & DevOps Tools\tMicrosoft Fabric, Azure Data Factory (ADF), SSMS Data Platforms & Streaming\tDatabricks, Apache Spark, Apache Kafka, Flink Analytics & Visualization\tPower BI (DAX, Power Query), Tableau, Excel, Pandas, NumPy, Matplotlib, Seaborn AI & LLM Development\tLangChain, LangGraph, LLMs, RAG, LLM API Integration Tools & Core Concepts\tGit, GitHub, Data Structures, OOP, Machine Learning, AI I’m an Associate Data Engineer at CloudNexus IT Solutions. I work with data engineering tools and cloud platforms to support data ingestion, processing, transformation, orchestration, and analytics. I enjoy learning new technologies, taking ownership of tasks, and collaborating actively with colleagues."
+        },
+        {
+            "name": "Vaishnavi Singh",
+            "designation": "Associate Data Engineer",
+            "department": "",
+            "skills": [
+                "Python",
+                "Java",
+                "SQL",
+                "Machine Learning",
+                "Data Analytics",
+                "Power BI",
+                "AWS",
+                "Azure",
+                "Docker",
+                "Pandas",
+                "NumPy",
+                "Git",
+                "GitHub",
+                "Snowflake",
+                "Databricks",
+                "Airflow",
+                "ETL",
+                "Data Engineering",
+                "DevOps"
+            ],
+            "professional_introduction": "Data Engineering & ETL\tData Pipelines, Data Ingestion, Data Processing, Data Transformation, Data Validation Cloud Platforms\tMicrosoft Azure, AWS (S3, EC2, RDS, Lambda, IAM, AWS Glue) Azure & DevOps Tools\tAzure Data Factory (ADF), Azure Functions,  Azure Synapse, Azure Key Vault, SSIS, SSMS Analytics & Visualization\tPower BI (DAX, Power Query), Excel, Pandas, NumPy, Matplotlib, Seaborn Tools & Core Concepts\tGit, GitHub, Data Structures, OOP, Machine Learning I’m Bhoomi Dubey, Data Engineer Trainee at Cloudnexus Digiweb Services Pvt. Ltd. I’m interested in data analytics, machine learning, and data engineering, and enjoy working with data to discover patterns and build practical applications. My experience includes Python, SQL, data analysis libraries, machine learning tools, and application development technologies. I have developed projects such as MediPredict and an AI Career Recommender, and I’m keen to keep learning, take ownership of tasks, and contribute collaboratively to team projects."
+        },
+        {
+            "name": "",
+            "designation": "Founder & CEO",
+            "department": "Founder’s Office",
+            "skills": [],
+            "professional_introduction": ""
+        },
+        {
+            "name": "",
+            "designation": "Chief Technology Officer (CTO)",
+            "department": "Founder’s Office",
+            "skills": [
+                "Leadership",
+                "Data Engineering"
+            ],
+            "professional_introduction": "I’m a passionate technologist currently working as the CTO, where I focus on building scalable solutions and driving innovation. A lot of my mindset comes from being a huge Lionel Messi and FC Barcelona fan—I believe in consistency, teamwork, and always striving to perform at the highest level. From following football with dedication to leading technology initiatives, I’ve learned to combine strategic thinking with a hands-on approach to solve real problems. I enjoy learning new things, working with strong teams, and building solutions that make a meaningful impact on the organization’s growth."
+        },
+        {
+            "name": "",
+            "designation": "RevOps",
+            "department": "Revenue Operations",
+            "skills": [],
+            "professional_introduction": "I’m a part of the RevOps (Revenue Operations) team, where I focus on solving operational challenges and driving consistent revenue growth for the company. My role involves identifying gaps, improving processes, and ensuring smooth coordination across different teams. I actively monitor monthly performance, work towards achieving sustainable growth, and ensure effective management of ongoing projects. I also contribute to securing new opportunities and continuously optimizing business efficiency to support overall organizational success."
+        },
+        {
+            "name": "",
+            "designation": "Revenue Operations (RevOps)",
+            "department": "Founder’s Office",
+            "skills": [],
+            "professional_introduction": "A driven RevOps professional focused on aligning marketing, sales, and customer success to accelerate growth. Committed to building scalable systems, optimizing processes, and leveraging data to contribute strategically to the organization’s success."
+        },
+        {
+            "name": "",
+            "designation": "Revenue Operations (RevOps)",
+            "department": "",
+            "skills": [],
+            "professional_introduction": "I have a strong focus on time management, problem-solving, and curiosity, along with an ownership mindset. I consistently look for ways to drive revenue growth and ensure that I focus on the most effective and high-impact activity I am part of the RevOps (Revenue Operations) team, where my primary focus is on solving operational challenges and driving consistent revenue growth for the company. I work closely on identifying gaps, improving processes, and ensuring smooth coordination across teams. I actively monitor monthly performance, focus on achieving sustainable growth, and ensure proper management of ongoing projects. Additionally, I contribute to securing new projects and optimizing overall business efficiency."
+        },
+        {
+            "name": "",
+            "designation": "Revenue Operations (RevOps)",
+            "department": "",
+            "skills": [],
+            "professional_introduction": "I’m currently working as a RevOps, where I manage revenue operations along with key HR responsibilities and Revenue responsibilities. My role also involves handling the team and ensuring that day-to-day operations run smoothly. I enjoy taking ownership of my work and balancing multiple responsibilities effectively. I take pride in my management skills, my ability to stay organized, and to delivering quality work."
+        },
+        {
+            "name": "",
+            "designation": "Revenue Operations (RevOps)",
+            "department": "",
+            "skills": [],
+            "professional_introduction": "A driven RevOps professional focused on aligning marketing, sales, and customer success to accelerate growth. Committed to building scalable systems, optimizing processes, and leveraging data to contribute strategically to the organization’s success. Sakshi Ughade"
+        },
+        {
+            "name": "",
+            "designation": "Sales and Marketing Intern",
+            "department": "",
+            "skills": [
+                "Leadership"
+            ],
+            "professional_introduction": "I am a BBA graduate from KL University with a specialization in Digital Marketing. I am a motivated, responsible, and quick-learning individual with a strong interest in sales, marketing, business development, and building professional relationships. Currently, I am working as a Sales and Marketing Intern at CloudNexus, where I am gaining practical exposure to business development, lead generation, prospecting, client engagement, and marketing activities. I am developing my skills in identifying potential clients, researching target audiences, and supporting business growth initiatives. I also have previous internship experience in Supply Chain Management at Zepto, where I gained practical exposure to operational coordination, Excel reporting, inventory tracking, and cross-functional teamwork. I am adaptable, eager to learn new technologies and business strategies, and committed to continuously improving my professional skills while contributing positively to the organization's growth. Aashi Sharma"
+        },
+        {
+            "name": "",
+            "designation": "Business Development Associate Trainee",
+            "department": "",
+            "skills": [
+                "Communication"
+            ],
+            "professional_introduction": "Ambitious and results-driven B.Tech Computer Science student with a strong interest in Business Development, Sales Strategy, Client Relationship Management, and Business Operations. Equipped with effective communication, interpersonal, analytical, and problem-solving abilities, with a keen understanding of customer engagement, lead generation, market research, and client acquisition. Possess a proactive and growth-oriented mindset, with the ability to understand business requirements, identify potential opportunities, build professional relationships, and contribute towards organizational objectives. Interested in developing business strategies, understanding customer needs, supporting sales initiatives, and creating long-term client relationships. A quick learner with strong adaptability, professional discipline, and a collaborative approach to teamwork. Committed to taking ownership of assigned responsibilities, achieving measurable targets, continuously improving professional capabilities, and contributing to sustainable business growth. Eager to learn from experienced professionals and develop into a valuable contributor to the organization’s success. Soumya Saxena"
+        },
+        {
+            "name": "",
+            "designation": "Associate DevOps Engineer – Ariba",
+            "department": "Ariba Team",
+            "skills": [
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "GitHub",
+                "DevOps"
+            ],
+            "professional_introduction": "My name is  Raj Singh, a DevOps Engineer currently based in Bhopal. I am originally from Dhanbad, Jharkhand. I have completed my B.Tech from Sagar Institute of Science, Technology and Engineering (2022–2025).I have hands-on experience in cloud infrastructure, automation, and deployment pipelines using AWS, Docker, Kubernetes, and Terraform. I specialize in CI/CD and GitOps practices with tools like GitHub and ArgoCD, and I am passionate about building scalable systems and optimizing deployment workflows."
+        },
+        {
+            "name": "",
+            "designation": "Associate DevOps Engineer – 1",
+            "department": "Ariba",
+            "skills": [
+                "Python",
+                "JavaScript",
+                "TypeScript",
+                "AWS",
+                "Azure",
+                "Docker",
+                "Kubernetes",
+                "React",
+                "Node.js",
+                "Git",
+                "GitHub",
+                "DevOps"
+            ],
+            "professional_introduction": "CI/CD Tools\tGitHub Actions, GitLab CI/CD, Jenkins, Azure DevOps I am a Senior DevOps Engineer with strong expertise in cloud platforms, containerization, and automation. Skilled in AWS, Kubernetes, Docker, Terraform, and CI/CD tools, I design and manage scalable, secure, and high-performance infrastructure. I focus on building scalable, reliable, and secure systems while streamlining development and deployment workflows."
+        },
+        {
+            "name": "",
+            "designation": "Associate DevOps Engineer – 1",
+            "department": "Ariba Team",
+            "skills": [
+                "AWS",
+                "Azure",
+                "Docker",
+                "Git",
+                "GitHub",
+                "DevOps"
+            ],
+            "professional_introduction": "DevOps Engineer with practical experience in cloud platforms and automation tools including Terraform, Git, GitHub, Jenkins, AWS, and Azure. Skilled in implementing CI/CD pipelines, managing infrastructure as code, and improving deployment efficiency through automation. Passionate about optimizing development and operations workflows, ensuring reliability, scalability, and continuous delivery in modern cloud environments."
+        },
+        {
+            "name": "",
+            "designation": "Associate DevOps Engineer 1",
+            "department": "Ariba",
+            "skills": [
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "Git",
+                "DevOps"
+            ],
+            "professional_introduction": "Hi, I’m a DevOps Trainee on the Ariba Team who enjoys working with cloud and automation. I like exploring tools like Linux, AWS, Docker, Kubernetes, and Jenkins, and learning how everything connects to make systems run smoothly. I’m always curious to learn new things, improve workflows, and collaborate with the team. Outside of work, I enjoy experimenting with tech and picking up new skills along the way. My name is Diksha Turkar, and I am working as a DevOps Trainee with a strong interest in cloud computing, automation, and infrastructure management. I have hands-on experience with tools such as Docker, Terraform, Git, and CI/CD pipelines. I enjoy learning new technologies and building efficient deployment workflows, and I am passionate about improving development and operations processes through automation and modern DevOps practices."
+        },
+        {
+            "name": "",
+            "designation": "Associate DevOps Engineer 1",
+            "department": "Ariba",
+            "skills": [
+                "Python",
+                "AWS",
+                "Azure",
+                "Docker",
+                "Kubernetes",
+                "Git",
+                "GitHub",
+                "DevOps"
+            ],
+            "professional_introduction": "Cloud Platform\tAWS (EKS, EC2, S3, ALB), Azure Kubernetes Service DevOps Practices\tInfrastructure as Code (IaC), DevOps Fundamentals My name is Prashant Choudhary, and I am working as an Associate DevOps Engineer with a strong interest in cloud technologies, automation, and modern DevOps practices. I am currently pursuing B.Tech in Information Technology from Barkatullah University, Bhopal. I have hands-on experience with tools and technologies such as AWS, Docker, Kubernetes, Terraform, Git, and CI/CD pipelines. I enjoy building projects, learning new technologies, and understanding how systems work end-to-end. I am particularly interested in optimizing workflows, automating deployments, and improving development and operations efficiency through DevOps practices."
+        },
+        {
+            "name": "",
+            "designation": "Associate DevOps Engineer 1",
+            "department": "DevOps",
+            "skills": [
+                "Java",
+                "JavaScript",
+                "SQL",
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "Git",
+                "GitHub",
+                "DevOps"
+            ],
+            "professional_introduction": "Backend Technologies\tSpring Boot, Spring MVC, Spring Security, Spring Data JPA, REST APIs AI & Intelligent Systems\tSpring AI, LLMs, RAG Developer Tools\tGit, GitHub, IntelliJ IDEA, VS Code, Postman, Docker, Kubernetes, Swagger Core Concepts\tData Structures & Algorithms, OOP, Microservices Architecture, Clean Code, Debugging My name is Sangram Rajpoot, and I am working as an Associate DevOps Engineer with a strong interest in cloud technologies, automation, and modern DevOps practices. I have hands-on experience with tools such as Docker, Kubernetes, Git, CI/CD pipelines, and AWS fundamentals. Along with DevOps, I also have experience in backend development using Java and Spring Boot, enabling me to understand and manage applications from development to deployment. I enjoy building scalable systems, automating workflows, and improving deployment processes to create efficient, reliable, and production-ready applications."
+        },
+        {
+            "name": "",
+            "designation": "- Software Development Engineer (SDE-2)",
+            "department": "",
+            "skills": [
+                "Python",
+                "JavaScript",
+                "SQL",
+                "React",
+                "Node.js",
+                "Git",
+                "Django",
+                "DevOps"
+            ],
+            "professional_introduction": "Full Stack Developer with 1.2 years of experience specializing in building scalable, end-to-end web applications. Expert in developing high-performance user interfaces with React.js and robust backend architectures using Node.js and Python (FastAPI, Django). Proven track record in managing complex data environments across SQLand NoSQL (MongoDB) databases, ensuring seamless API integration and system monitoring. 👤Harsh Mankar"
+        },
+        {
+            "name": "",
+            "designation": "Associate Data Engineer- 1",
+            "department": "",
+            "skills": [
+                "Python",
+                "Power BI",
+                "Tableau",
+                "AWS",
+                "Azure",
+                "Docker",
+                "Pandas",
+                "NumPy",
+                "Snowflake",
+                "Databricks",
+                "Airflow",
+                "ETL",
+                "Data Engineering"
+            ],
+            "professional_introduction": "Programming & Querying\tPython, PySpark, Pandas, NumPy, Matplotlib Data Visualization Tools\tPower BI, Tableau, Advanced MS Excel Analytical Abilities\tData Cleaning, Exploratory Data Analysis (EDA), ETL, Insight Generation Data & Web Technologies\tDatabricks, Snowflake, Apache Kafka, Docker, Airflow I am Harsh Mankar and I am a Data Engineer who draws inspiration from beyond the screen to build smarter, more resilient systems. My drive to untangle complex information and build seamless data pipelines comes from a familiar place: the satisfaction of perfectly aligning a Rubik’s cube. I look for the most efficient, elegant patterns to organize data, rather than just writing code. When it comes to tackling high-stakes projects or diving into new challenges, I pull directly from the strategic mindset and split-second adaptability required in competitive eSports like Valorant and BGMI. The focus needed to clutch a round translates directly into how I solve problems and troubleshoot under pressure—a resilience I’ve put to the test by balancing my final-year studies with a demanding night-shift role. To keep my collaborative edge and agility sharp, I look to my time on the football pitch and the badminton court. For me, the energy, teamwork, and tactics used in play are the exact tools I need to innovate and succeed in data engineering."
+        },
+        {
+            "name": "",
+            "designation": "Associate Data Engineer- 1",
+            "department": "",
+            "skills": [
+                "Python",
+                "SQL",
+                "AWS",
+                "Azure",
+                "Docker",
+                "Snowflake",
+                "Databricks",
+                "Airflow",
+                "ETL",
+                "Data Engineering"
+            ],
+            "professional_introduction": "Data & Web Technologies\tSnowflake, Databricks, Apache Kafka, Apache Airflow, Docker, Microsoft Fabric I am a Data Engineer, where I focus on building end-to-end ETL pipelines and working on I enjoy competitive esports like Valorant, Apex Legends, etc. Though, I find mostly myself busy with learning about astronomy and software tools. My curiosity and excitement to learn new data engineering tools and solving problems are what drive me to work every day."
+        },
+        {
+            "name": "",
+            "designation": "Associate Data Engineer- 1",
+            "department": "",
+            "skills": [
+                "Python",
+                "Java",
+                "SQL",
+                "Data Analytics",
+                "Power BI",
+                "Tableau",
+                "AWS",
+                "Azure",
+                "Snowflake",
+                "ETL",
+                "Django",
+                "Data Engineering"
+            ],
+            "professional_introduction": "Data Engineering & ETL\tData Pipelines, Data Processing, Data Transformations Cloud & Big Data Tools\tMicrosoft Fabric, AWS (Basics), Microsoft Azure Data Visualization & BI\tPower BI, Tableau (Dashboard Creation, Interactive Visualizations) Data Analytics & Reporting\tData Cleaning, Data Analysis, Insight Generation I’m an aspiring Data Engineer with a passion for turning raw data into meaningful insights. I love learning and exploring new things every day, which keeps me curious and adaptable. Outside of work, I enjoy reading, solving puzzles, writing creatively, playing badminton, and traveling. Something different about me is that I love finding connections and patterns in everyday life, whether it’s in nature, people, or stories—it helps me bring a unique perspective to problem-solving and analysis."
+        },
+        {
+            "name": "",
+            "designation": "Associate Data Engineer-1",
+            "department": "",
+            "skills": [
+                "Python",
+                "Java",
+                "SQL",
+                "Power BI",
+                "Tableau",
+                "AWS",
+                "Azure",
+                "Snowflake",
+                "Databricks",
+                "ETL",
+                "Leadership",
+                "Data Engineering"
+            ],
+            "professional_introduction": "Data Engineering\tData Pipeline Development, ETL Processes, Data Processing My name is Khushboo Padmakar. I am a motivated and disciplined individual with a positive attitude towards learning and personal growth. I have a strong interest in playing volleyball, which has helped me build qualities like teamwork, leadership, and time management. It also keeps me active and focused. I consider myself adaptable, responsible, and eager to take on new challenges. I always try to give my best in every opportunity and continuously work on improving myself."
+        },
+        {
+            "name": "",
+            "designation": "Associate Data Engineer Intern",
+            "department": "",
+            "skills": [
+                "Python",
+                "SQL",
+                "Machine Learning",
+                "Data Science",
+                "AWS",
+                "Azure",
+                "Docker",
+                "Pandas",
+                "NumPy",
+                "Scikit-learn",
+                "Git",
+                "GitHub",
+                "Snowflake",
+                "Databricks",
+                "Apache Spark",
+                "Airflow",
+                "ETL",
+                "Data Engineering",
+                "DevOps"
+            ],
+            "professional_introduction": "AI/ML\tMachine Learning, NLP, RAG, LangChain, LangGraph, LLMs, Prompt Engineering I'm Avinash Singh . I work as a Data Engineer and Data Scientist Intern at Cloud Nexus, primarily focusing on Python, SQL, PySpark, Databricks, and cloud technologies. My experience includes building and maintaining scalable data pipelines, data ingestion, ETL/ELT workflows, data transformation, and data validation. I have worked with cloud platforms like Azure and AWS, along with technologies such as Azure Data Factory, ADLS Gen2, Delta Lake, and Snowflake. Along with Data Engineering, I also work on Data Science and Machine Learning solutions, including data preprocessing, exploratory data analysis, model development, model evaluation, and deployment using Python, Pandas, NumPy, and Scikit-learn. I also work on Generative AI and LLM-based applications, including RAG pipelines, NLP solutions, prompt engineering, and LLM integration. I use frameworks and technologies such as LangChain, LangGraph, Vector Databases, and Agentic AI to develop intelligent applications and automate business workflows. My primary focus is on building end-to-end Data and AI solutions, from data ingestion and processing to machine learning model development and production-ready AI applications that solve real-world business problems. AI/ML\tMachine Learning, NLP, RAG, LangChain, LangGraph, LLMs, Prompt Engineering, Generative AI I'm Shivani, a Data Engineer Intern at Cloud Nexus. I specialize in building end-to-end data pipelines using Python, SQL, PySpark, Airflow, Databricks, and Snowflake, along with cloud platforms like AWS and Azure. My work involves data ingestion, transformation, orchestration, real-time data processing, and data quality management. Alongside Data Engineering, I also work with Machine Learning and Generative AI, exploring technologies such as LangChain, LangGraph, RAG, Vector Databases, and LLMs to build intelligent applications and automate business workflows. I'm passionate about working with modern data and AI technologies to develop scalable solutions for real-world business challenges."
+        }
+    ]
+}
+

@@ -1,0 +1,2468 @@
+Who We Are ?
+
+Tuesday, February 25, 2025
+12:35 PM
+
+At CloudNexus, we are more than just an IT consulting company—we are innovators, problem-solvers, and architects of the digital future. We specialize in progressive IT solutions, cloud transformation, AI-driven automation, and enterprise consulting, helping businesses thrive in an ever-evolving tech landscape. 
+
+Our team of technology experts, strategists, and problem-solvers collaborates closely with clients to design tailored solutions that enhance efficiency, drive growth, and future-proof operations. Whether it's cloud migration, software development, automation, or cybersecurity, we ensure that your IT ecosystem is agile, secure, and optimized for success.
+
+Why CloudNexus ?
+
+Tuesday, February 25, 2025
+12:36 PM
+
+Choosing the right technology partner is crucial for business success. At CloudNexus, we don’t just offer IT solutions—we create transformative experiences that drive innovation, efficiency, and growth. Here’s why businesses trust us:
+
+🚀 Innovative & Scalable Solutions 
+We leverage the latest advancements in cloud computing, AI, and automation to develop smart, future-ready IT solutions. Our approach ensures your business stays ahead in the digital era.
+
+🤝 Tailored Approach 
+Every business is unique, and so are its challenges. We take a consultative approach, designing customized IT strategies that align with your goals, industry demands, and operational needs.
+
+🔧 Product-Driven Innovation
+Beyond consulting, we develop intelligent digital products that simplify daily operations, enhance efficiency, and improve user experiences. From HRMS systems to AI-powered automation tools, our solutions make technology work for you.
+
+🔒 Security & Reliability
+Cybersecurity and data protection are at the core of everything we do. We implement robust security protocols to safeguard your IT infrastructure, ensuring compliance, privacy, and peace of mind.
+
+🌍 Expert Team & Global Experience
+Our team of seasoned IT consultants, engineers, and strategists brings extensive experience in helping businesses worldwide navigate complex technological landscapes.
+
+📈 Business-Centric Results
+We don’t just implement technology—we align it with your business objectives, ensuring measurable improvements in efficiency, productivity, and profitability.
+
+✨ End-to-End Support
+From initial consultation to deployment and ongoing support, we are committed to providing seamless, 24/7 assistance, ensuring smooth and uninterrupted IT operations.
+
+Our Vision & Mission
+
+Tuesday, February 25, 2025
+12:41 PM
+
+🌍 Vision
+To be the global leader in IT solutions and digital product innovation, empowering businesses with progressive technology that enhances efficiency, scalability, and growth. At CloudNexus, we envision a future where businesses thrive by leveraging smart, automated, and future-ready solutions.
+					
+						
+
+
+🚀 Mission
+At Cloud Nexus, our mission is to redefine the IT landscape by:
+🔹 Developing industry-leading IT solutions and products that enable businesses to operate efficiently, automate workflows, and stay ahead in a rapidly evolving digital world.
+🔹 Transforming outdated methodologies by replacing legacy systems with modern, intelligent, and scalable solutions tailored to each business’s needs.
+🔹 Driving digital innovation through AI, cloud computing, and automation, ensuring seamless integration of technology into daily business operations.
+🔹 Empowering businesses of all sizes with accessible, secure, and intelligent IT infrastructure that fosters productivity and long-term success.
+
+
+Our Expertise
+
+Tuesday, February 25, 2025
+12:53 PM
+
+At CloudNexus, we offer a diverse range of IT solutions and digital services designed to empower businesses with progressive technology. From custom software development to cloud solutions and digital transformation, our expertise helps organizations optimize efficiency, enhance scalability, and drive innovation.
+
+📱 Mobile App Development
+We design and develop high-performance mobile applications for iOS and Android, ensuring a seamless user experience with advanced functionality.
+
+💻 Web Development
+Our team builds responsive, fast, and secure web applications, from simple websites to complex enterprise-level platforms tailored to your business needs.
+
+🖥️️ Software Development
+We create custom software solutions that streamline operations, improve efficiency, and drive business growth with modern and scalable architectures.
+
+👥 Hire Dedicated Teams
+Access a highly skilled team of developers, designers, and IT professionals to work on your projects, ensuring flexibility and cost efficiency.
+
+💾 Product Engineering
+From concept to deployment, we specialize in end-to-end product development, helping businesses bring innovative digital solutions to life.
+
+🎨 UI/UX Development
+Our expert designers craft intuitive and engaging user interfaces, enhancing user experience with creative and functional designs.
+
+⚙️ Digital Transformation
+We help businesses modernize their legacy systems, automate processes, and integrate AI-driven solutions to stay ahead in the digital era.
+
+🛒 E-Commerce Development
+We develop custom e-commerce platforms with secure payment gateways, seamless UI/UX, and scalable features to maximize sales and customer engagement.
+
+☁️ SaaS Development
+From multi-tenant applications to cloud-native SaaS platforms, we create scalable, high-performance software solutions that drive business success.
+
+📈 Digital Marketing
+Enhance your online presence with our SEO, social media marketing, and PPC strategies, driving engagement and increasing brand visibility.
+
+🔒 Technology Consulting
+We provide expert IT consulting services, guiding businesses in adopting the right technology stack, cloud strategy, and infrastructure planning.
+
+🚀 MVP Development
+Transform your ideas into functional prototypes with our Minimum Viable Product (MVP) development, ensuring a fast and cost-effective launch.
+
+🌐 Cloud Services
+We offer cloud migration, management, and optimization services, helping businesses leverage the power of AWS, Azure, and Google Cloud.
+
+💡 IT Consulting
+Our IT consulting services help businesses strategize, plan, and implement technology solutions that align with their objectives and enhance operational efficiency.
+
+🤖 Data Science, AI & ML
+We develop AI-driven solutions, predictive analytics, and machine learning models to help businesses make data-backed decisions and automate processes.
+
+⚡ DevOps & Cloud Automation
+Our DevOps services streamline development, testing, and deployment through CI/CD, containerization, and automated cloud infrastructure management.
+
+🌍 IoT & Automation
+We create smart IoT solutions and automation frameworks that enable businesses to optimize operations, enhance efficiency, and improve data-driven decision-making.
+
+🛡️ Cybersecurity & Compliance
+Our cybersecurity solutions protect businesses from digital threats with risk assessments, secure cloud environments, data encryption, and compliance management.
+
+📐 System Architecture & Design
+We design scalable, secure, and high-performance system architectures, ensuring optimal functionality, maintainability, and future scalability.
+
+App Development(Web/Mobile)
+
+Tuesday, February 25, 2025
+1:34 PM
+
+📌 FinTech – AI-Powered Financial Management App
+A secure and AI-driven personal finance app that helps users track expenses, manage budgets, invest smartly, and analyze spending patterns. Features include automated savings plans, fraud detection, digital wallets, and seamless payment integration.
+					
+
+
+📌 MedTech – Telemedicine & Remote Healthcare App
+A HIPAA-compliant telehealth platform that enables virtual doctor consultations, remote patient monitoring, AI-powered diagnostics, and e-prescriptions. Integrated with wearables and EHR systems, this app enhances accessibility to medical care.
+					
+
+
+📌 EdTech – AI-Driven E-Learning Platform
+An interactive and adaptive learning platform that leverages AI and gamification to personalize education. Features include live classes, AI tutors, quizzes, progress tracking, and collaborative learning tools for students and professionals.
+					
+
+
+📌 Enterprise – Smart Business Operations & ERP App
+A custom-built enterprise application that automates and integrates HR, finance, inventory, and project management. Features AI-powered analytics, workflow automation, real-time dashboards, and cloud-based collaboration tools to streamline operations.
+						
+
+Cloud & DevOps
+
+Tuesday, February 25, 2025
+1:53 PM
+
+1️⃣ Cloud-Native Application Development
+Build and deploy scalable, high-performance cloud-native applications using microservices architecture, Kubernetes, and serverless computing on platforms like AWS, Azure, and Google Cloud.
+
+
+2️⃣ DevOps & CI/CD Automation
+Accelerate software delivery with CI/CD pipelines, automated testing, containerization (Docker, Kubernetes), and infrastructure as code (IaC) to ensure seamless integration and continuous deployment.
+
+
+3️⃣ Cloud Migration & Modernization
+Seamlessly migrate on-premise infrastructure, applications, and databases to the cloud while modernizing legacy systems for better scalability, security, and cost efficiency.
+
+
+4️⃣ Cloud Security & Compliance
+Implement robust cloud security solutions with identity and access management (IAM), encryption, threat detection, and compliance automation to protect cloud workloads from cyber threats.
+
+Cyber Security
+
+Tuesday, February 25, 2025
+1:50 PM
+
+🛡️ Advanced Threat Detection & Prevention
+A real-time cybersecurity solution that leverages AI and machine learning to identify and mitigate potential cyber threats, including malware, phishing attacks, and ransomware. This ensures proactive security for businesses of all sizes.
+
+
+🔐 Identity & Access Management (IAM) Solutions
+A robust IAM system that enables multi-factor authentication (MFA), role-based access control (RBAC), and biometric authentication to protect sensitive business data and ensure only authorized personnel have access.
+
+
+🌍 Cloud Security & Compliance Services
+Comprehensive cloud security solutions that safeguard AWS, Azure, and Google Cloud environments from cyber threats. Includes data encryption, security audits, compliance management (GDPR, HIPAA, ISO), and automated threat response.
+
+
+📊 Security Risk Assessment & Penetration Testing
+A cybersecurity audit and penetration testing service that helps businesses identify vulnerabilities, assess risks, and strengthen their IT infrastructure by simulating real-world cyberattacks and providing actionable security recommendations.
+
+IoT & Automation Solutions
+
+Tuesday, February 25, 2025
+1:46 PM
+
+📌 Smart Industrial Automation System
+An IoT-powered industrial automation solution that enhances manufacturing efficiency by enabling real-time monitoring, predictive maintenance, and remote equipment control. It reduces downtime and optimizes production workflows.
+
+
+
+📌 Smart Home & Office Automation
+A cloud-connected IoT platform that automates lighting, security systems, HVAC, and energy management. Users can control devices remotely via mobile apps, voice assistants, and AI-based automation triggers for energy efficiency and security.
+
+
+📌 IoT-Based Fleet & Asset Management
+An AI-powered fleet and asset tracking system that uses GPS, RFID, and IoT sensors to monitor vehicle health, driver behavior, fuel consumption, and logistics operations in real time, improving efficiency and reducing operational costs.
+
+
+📌 AI-Driven Smart Healthcare Monitoring
+An IoT-based remote patient monitoring system that collects real-time health data using wearables and smart sensors. It enables AI-driven diagnostics, alerts for critical conditions, and seamless integration with healthcare providers.
+
+Data Science 
+
+Tuesday, February 25, 2025
+1:56 PM
+
+📊 Predictive Analytics for Business Intelligence
+Leverage machine learning and AI to analyze historical data and predict future trends. This solution helps businesses in finance, retail, and healthcare make data-driven decisions, optimize resources, and mitigate risks. 
+
+
+🛡️ Fraud Detection & Risk Management
+Using AI-driven anomaly detection and pattern recognition, this solution identifies fraudulent activities in banking, insurance, and e-commerce. It enhances security by analyzing real-time transactions, user behavior, and risk factors.
+
+
+📈 AI-Powered Customer Insights & Personalization
+Enhance customer experience with AI-driven analytics that process user data to personalize recommendations, predict purchasing behavior, and optimize marketing strategies for industries like e-commerce, entertainment, and travel. 
+
+
+🔬 Healthcare Data Analytics & AI Diagnostics
+Use big data analytics and deep learning models to process medical records, identify disease patterns, and assist doctors with early disease detection, treatment recommendations, and patient monitoring.
+
+Benefits
+
+Tuesday, March 17, 2026
+9:34 AM
+
+
+Perks and Benefits (Salary Account & Employee Benefits)
+The organization ensures a well-rounded employee experience by offering financial security, workplace convenience, and employee-friendly perks that support both professional and personal well-being.
+
+Banking & Financial Benefits
+
+1. Zero Minimum Balance
+No minimum balance requirement for hassle-free account maintenance.
+
+2. Free Passbook & Cheque Book
+	• First passbook issued free
+	• Up to 25 cheque leaves per quarter (basic)
+	• Unlimited cheque leaves for premium accounts
+
+3. Free Alerts & Notifications
+SMS and WhatsApp alerts (free for higher account categories)
+
+4. Locker Rent Concession
+	• 50% concession for mid-tier accounts
+	• Up to 100% concession for premium account holders
+
+5. Free Debit Card Benefits
+	• 100% waiver on first issuance
+	• Access to premium debit cards (Visa / RuPay variants)
+
+6. ATM Transaction Benefits
+	• 10 free transactions/month at bank ATMs
+	• 5 free transactions/month at other bank ATMs
+
+7. Insurance Coverage
+	• Accidental Death Cover: Up to ₹50 Lakhs
+	• Permanent Disability: Up to ₹50 Lakhs
+	• Partial Disability: Up to ₹25 Lakhs
+	• Air Accident Cover: Up to ₹2 Crores
+	• Child Education Cover: Up to ₹10 Lakhs
+
+8. Loan & Advance Facilities
+	• Salary Advance: Up to 1 month salary or ₹1 Lakh
+	• Instant Personal Loan: Up to ₹5 Lakhs (based on eligibility)
+
+Employee Welfare & Lifestyle Benefits
+
+9. Complimentary Meals
+To support employee well-being and convenience, the organization provides:
+	• Breakfast
+	• Lunch
+	• Dinner
+	• Tea/Chai at regular intervals
+
+10. Team Outings & Engagement Activities
+	• Monthly team outings (up to 2 times a month)
+	• Fun activities to promote team bonding and a positive work environment
+
+11.Chill Room
+
+A dedicated relaxation area available for booking based on slot availability. It includes a PS5, indoor games like chess, UNO, etc., and bunk beds for rest and relaxation.
+
+12. Supportive Work Culture
+A collaborative and friendly environment that encourages teamwork, growth, and employee satisfaction.
+
+Upcoming Benefits
+
+13. Provident Fund (PF) Benefits
+• PF facility will be introduced soon for full-time employees
+• This will help employees build long-term savings and financial security
+
+Introduction 
+
+Tuesday, February 25, 2025
+2:20 PM
+
+1.1 Purpose
+The purpose of this policy document is to establish clear guidelines for employee behavior, responsibilities, and the processes within CloudNexus DigiWeb Services Private
+Limited. It ensures that all staff are aware of the company’s standards and expectations
+and have the necessary resources to work effectively.
+
+
+1.2 Scope
+This policy applies to all employees, including full-time, part-time, temporary, contractors, and remote employees. It outlines the company’s expectations and employee obligations while ensuring compliance with legal requirements.
+
+
+1.3 Company Values and Mission
+CloudNexus DigiWeb Services Private Limited is committed to innovation, integrity, and
+collaboration. Our mission is to deliver cutting-edge software solutions that transform
+businesses while promoting a positive, inclusive, and supportive work environment for
+our team.
+Employment Policies
+
+Tuesday, February 25, 2025
+2:24 PM
+
+2.1 Hiring and Recruitment
+	• Recruitment Process: All job postings will be advertised internally and externally to provide equal opportunities. Selection is based on qualifications and experience relevant to the role.
+	
+	• Equal Opportunity Employment: We are committed to equal employment opportunities regardless of race, gender, religion, sexual orientation, or age.
+	
+	• Background Checks: As part of our recruitment process, all new hires will undergo background checks, including references, criminal checks, and employment history verification.
+
+
+2.2 Employee Classification
+	• Full-time Employees: Employees who work at least 48 hours per week.
+	• Part-time Employees: Employees who work less than 48 hours per week.
+	• Contractors: Independent contractors hired for specific projects.
+	• Remote Employees: Employees authorized to work from locations outside the office, either temporarily or permanently.
+
+
+2.3 Probation Period
+	• Duration: All new employees will undergo a probation period of 3 to 6 months.
+	• Evaluation Criteria: Performance will be evaluated based on job performance, punctuality, and adherence to company policies during the probation period. At the end of the period, a decision will be made regarding permanent employment.
+
+
+2.4 Code of Conduct
+	• Professional Behavior: All employees must always act with professionalism and integrity. Respect for colleagues, clients, and stakeholders is mandatory.
+	
+	• Anti-Harassment: Harassment of any form, including but not limited to verbal, physical, or sexual harassment, will not be tolerated.
+	
+	• Dress Code: While we maintain a casual dress policy, employees are expected to dress appropriately, particularly when meeting clients or attending formal meetings.
+
+
+2.5 Termination Policy
+	• Voluntary Resignation: Employees are required to provide at least four weeks’ notice when resigning.
+	
+	• Involuntary Termination: The company reserves the right to terminate employment for poor performance, misconduct, or violation of company policies, subject to applicable laws.
+	
+	• Notice Period: Notice periods may vary depending on the role and the nature of the employment contract.
+Work Hours & Attendance
+
+Tuesday, February 25, 2025
+2:33 PM
+
+3.1 Work Hours
+Standard Work Hours
+	• Day Shift: Employees are expected to work from 10:30 AM to 7:30 PM, Monday through Friday, unless otherwise stated in their contract.
+	• Night Shift: Employees assigned to night shifts must adhere to the designated shift timings as per project requirements, which will be communicated in advance.
+	
+Project-Based Work Hours
+Employees are required to work within the allocated project hours as defined by their respective teams. Adherence to project schedules and deadlines is essential to ensure seamless workflow and timely deliverables.
+
+Flexible Working
+Flexible working arrangements may be considered, subject to manager approval and business requirements. Employees requesting flexibility must ensure that core operational needs and project commitments are met.
+
+
+3.2 Attendance and Punctuality
+	• Expectation: Employees are expected to be punctual and adhere to their scheduled hours.
+	
+	• Reporting Absence: If unable to attend work, employees must inform their manager as soon as possible, specifying the reason for the absence.
+
+
+3.3 Overtime Policy
+	• Approval Process: Overtime work must be pre-approved by the manager.
+	• Compensation: Overtime will be compensated either with additional pay or time off in lieu, as per the applicable labor laws.
+
+Compensation & Benefits
+
+Tuesday, February 25, 2025
+2:42 PM
+
+4.1 Payroll
+	• Payment Schedule: Employees will be paid on a bi-weekly or monthly basis, depending on their contract.
+	
+	• Deductions: Payroll will reflect necessary deductions for taxes, insurance, and other statutory deductions.
+
+
+4.2 Leave Policies
+Annual Leave
+	• Full-time employees are entitled to 18 days of paid annual leave per year.
+	• Leave requests must be approved in advance to ensure smooth business operations.
+	• Employees are required to inform and submit leave requests at least one month in advance, except in cases of emergency or special circumstances.
+
+Sick Leave
+	• Employees may avail up to 12 days of sick leave annually.
+	• A medical certificate is required for absences exceeding 3 consecutive days.
+	• Sick Leaves are not Paid Leaves.
+
+Parental Leave
+	• Maternity and paternity leave will be granted in accordance with local labor laws and regulations.
+	• Employees must notify HR and their manager well in advance to facilitate smooth transitions.
+
+Public Holidays
+	• The company observes national public holidays as per the official holiday calendar.
+	• If employees are required to work on a public holiday, a compensatory leave will be provided.
+
+📌 Note: Public holiday benefits and paid leaves are only applicable to full-time employees who have successfully completed their probation period.
+
+📌 Note: Interns and trainees are not eligible for Work From Home (WFH) unless specifically approved under exceptional circumstances.
+
+📌 Note: Sandwich Leave Cut Policy states that if an employee takes leave immediately before and after a weekend or public holiday, the intervening days will also be counted as leave. This is done to prevent misuse of holidays and ensure fair attendance practices. For example, if an employee applies for leave on Friday and Monday, the Saturday and Sunday in between will also be deducted from the leave balance, making it 4 leave days in total. The policy applies to all employees unless exempted under special cases such as approved medical or emergency leave.
+
+
+4.3 Health and Wellness Benefits
+	• Health Insurance: CloudNexus DigiWeb Services Private Limited provides comprehensive health insurance plans for employees, which may include medical, dental, and vision coverage.
+	
+	• Mental Health Support: Employees have access to mental health resources, including counseling services.
+	
+	• Wellness Programs: The company offers wellness programs such as gym memberships or virtual fitness programs.
+	Information Security & Data Protection
+
+Tuesday, February 25, 2025
+2:52 PM
+
+5.1 Data Privacy 
+	• Handling Sensitive Information: Employees must handle sensitive company and customer information in accordance with data privacy regulations such as GDPR. Unauthorized sharing of data is strictly prohibited.
+	
+	• Compliance: Employees must comply with all relevant data protection regulations.
+
+
+5.2 Cybersecurity
+	• Password Policies: Employees are required to use strong passwords and change them regularly. Sharing passwords is strictly prohibited. 
+	
+	• Use of Company Devices: Company laptops, phones, and other devices must be used responsibly. All software installations must be approved by IT.
+	
+	• Reporting Security Breaches: Any suspected data breaches or cybersecurity incidents must be reported immediately to the IT department.
+
+
+5.3 Confidentiality
+	• Non-Disclosure Agreements (NDAs): All employees are required to sign NDAs to protect sensitive company information.
+	
+	• Proprietary Information: Employees must not disclose or use proprietary information outside the scope of their work.
+
+Use of Company Assets
+
+Tuesday, February 25, 2025
+2:56 PM
+
+6.1 Hardware and Software Usage
+	• Guidelines: Employees must use company hardware (laptops, monitors, phones) and software responsibly. All devices should be locked when unattended.
+	
+	• Software Licensing Compliance: Employees must only use licensed software approved by IT.
+
+
+6.2 Internet and Email Policy
+	• Appropriate Use: Internet access and email should be used primarily for work-related purposes. Personal browsing and non-work-related email should be kept to a minimum.
+	
+	• Prohibited Activities: Illegal downloads, viewing inappropriate content, or sharing sensitive company data is prohibited.
+
+
+6.3 Bring Your Own Device (BYOD) Policy
+	• Security Measures: Employees who use personal devices for work must ensure that their devices are secured with passwords and up-to-date security software.
+	
+	• Access to Company Networks: Personal devices may only access company networks through secure VPNs or other approved methods.
+Remote Work Policy
+
+Tuesday, February 25, 2025
+3:00 PM
+
+7.1 Eligibility
+Criteria
+	• Full-time employees who have successfully completed their probation period are eligible for up to 2 days of remote work per week.
+	• Remote work eligibility is determined based on job role, performance, and business needs.
+	• Final approval is at the discretion of management, ensuring that operational efficiency and team collaboration are maintained.
+	• Interns and trainees are not eligible for Work From Home (WFH) unless specifically approved under exceptional circumstances.
+	
+
+Application Process
+	• Employees must submit a formal request for remote work, specifying the preferred days and ensuring alignment with project requirements.
+	• Approval is subject to manager discretion and will be reviewed periodically based on performance and business priorities.
+	• Employees are required to inform and submit WFH requests at least one month in advance, except in cases of emergency or special circumstances.
+
+7.2 Expectations and Communication
+	• Availability: Remote employees are expected to be available during standard work hours or core business hours.
+	
+	• Communication Tools: All remote employees must use approved communication tools such as Slack, Microsoft Teams, and email for efficient collaboration.
+
+
+7.3 Equipment and Workspace Requirements
+	• Provision of Equipment: The company may provide essential equipment such as laptops or monitors.
+	
+	• Workspace: Remote employees must ensure that their workspace is safe, ergonomic, and free of distractions.
+
+Performance Management
+
+Tuesday, February 25, 2025
+3:07 PM
+
+8.1 Performance Reviews
+	• Frequency: Performance reviews will be conducted monthly, quarterly, semi-annually or annually. Informal feedback will be given regularly.
+	
+	• Evaluation Criteria: Performance will be evaluated based on job role, achievement of objectives, teamwork, and adherence to company policies.
+
+
+8.2 Training and Development
+	• Training Programs: The company offers various training programs, including workshops, online courses, and certifications.
+	
+	• Skill Development: Employees are encouraged to develop skills relevant to their job roles, and the company may provide financial assistance for job-related certifications.
+
+
+8.3 Career Progression
+	• Opportunities: The company promotes from within whenever possible. Employees will have access to mentorship programs to facilitate career growth.
+
+Health & Safety
+
+Tuesday, February 25, 2025
+3:10 PM
+
+9.1 Workplace Safety
+	• Emergency Procedures: In the event of an emergency, employees must follow the designated evacuation routes and report to the safety officer.
+	
+	• Reporting Hazards: Employees must immediately report any safety hazards or potential risks to their supervisor or HR.
+
+9.2 Ergonomics
+	• Ergonomic Support: The company provides guidance on setting up ergonomic workstations. Employees may request ergonomic equipment such as standing desks or ergonomic chairs.
+	
+	• Remote Workers: Remote employees must also ensure their work environment is ergonomically sound to prevent injury.
+
+Social Media & Public Relations
+
+Tuesday, February 25, 2025
+3:14 PM
+
+10.1 Social Media Use
+	• Personal vs. Professional Use: Employees are expected to exercise discretion when discussing company-related topics on social media. Company-related posts require approval from the PR or marketing team.
+	
+	• Prohibited Actions: Employees must not post confidential or proprietary information, or disparage the company, clients, or colleagues on social media.
+
+
+10.2 Media Inquiries
+	• Designated Spokesperson: Only designated individuals, such as the BA or PR manager, are authorized to speak with the media on behalf of the company.
+	
+	• Handling Inquiries: Employees must direct all media inquiries to the communications or PR department.
+Travel & Expense 
+
+Tuesday, February 25, 2025
+3:17 PM
+
+11.1 Travel Authorization
+	• Approval Process: All work-related travel must be pre-approved by the employee’s manager.
+	
+	• Allowed Travel Expenses: The company covers travel-related expenses such as transportation, accommodation, and meals within specified limits.
+
+
+11.2 Reimbursement Process
+	• Expense Claims: Employees must submit expense claims within 14 days of returning from a trip, including receipts for all expenses (cap: ___).
+	
+	• Required Documentation: All expense claims must be accompanied by receipts and a detailed description of the business purpose.
+
+IP(Intellectual Property) & Copyright 
+
+Tuesday, February 25, 2025
+3:22 PM
+
+13.1 Ownership of Work
+	• Company Ownership: Any code, software, or intellectual property developed during the course of employment is owned by CloudNexus DigiWeb Services Private Limited.
+	
+	• Open-Source Contributions: Employees may contribute to open-source projects with prior approval from management, as long as it does not conflict with their work.
+
+
+13.2 Use of Company IP
+	• Guidelines: Employees are prohibited from using company logos, trademarks, or proprietary information without written permission. Misuse of company IP may result in legal action.
+
+Disciplinary Action
+
+Tuesday, February 25, 2025
+3:19 PM
+
+12.1 Disciplinary Process
+	• Procedure: Disciplinary actions will be initiated in response to misconduct, poor performance, or violations of company policies. The process includes a verbal warning, written warning, and, if necessary, termination.
+	
+	• Types of Misconduct: Misconduct may include theft, harassment, discrimination, or insubordination.
+
+
+12.2 Appeal Process
+How to Appeal: Employees may appeal disciplinary actions by submitting a written request for review to HR within 10 days of receiving a decision.
+
+Exit Process
+
+Tuesday, February 25, 2025
+3:29 PM
+
+14.1 Resignation Procedure
+	• Notice Period: Employees must provide at least four weeks’ notice when resigning from the company. A formal resignation letter should be submitted to HR.
+	
+	• Exit Interview: HR will conduct an exit interview to gather feedback and discuss final employment details.
+
+14.2 Return of Company Property
+	• Procedure: Employees must return all company-issued property, including laptops, phones, and access cards, before their last day.
+	
+	• Deactivation of Access: All access to company systems, networks, and data will be terminated on the employee’s last working day.
+
+Policy Changes & Updates
+
+Tuesday, February 25, 2025
+3:32 PM
+
+15.1 Review Process
+	• Frequency: The company will review and update this policy document annually or as needed to reflect changes in laws or company practices.
+	• Communication: Any updates to the policy will be communicated via email and will require employees to acknowledge the changes.
+
+
+15.2 Employee Acknowledgment
+	• Acknowledgment: All employees must sign and return an acknowledgment form confirming they have read and understood the policies outlined in this document.
+
+
+
+
+
+				
+
+Freshers Roadmap 
+
+Tuesday, February 25, 2025
+3:53 PM
+
+Employee Growth and Transition Process (Trainee to Senior...........)
+This process outlines the journey for a new joiner to grow from a Trainee to a Senior Software Engineer, detailing the skills, experiences, and milestones that must be achieved at each stage.
+The process emphasizes clear performance expectations, skill development, and evaluation to ensure a smooth progression.
+
+
+SOP of Employees
+
+Tuesday, February 25, 2025
+3:38 PM
+
+Objective:
+To establish clear guidelines and expectations for employees to maintain professionalism, efficiency, and alignment with organizational goals.
+
+1. Professional Conduct
+1.1 Code of Ethics:
+	• Adhere to the organization's code of conduct, policies, and ethical standards.
+	• Maintain a respectful and professional demeanour in all interactions, whether with colleagues, clients, or external stakeholders.
+	
+1.2 Attendance and Punctuality:
+	• Report on working on time and adhering to the designated working hours.
+	• Notify your manager in advance of any planned absences or delays.
+
+1.3 Workplace Etiquette:
+	• Dress appropriately as per the organization's dress code policy.
+	• Ensure a clean and organized workspace to promote productivity.
+
+
+2. Task and Time Management
+2.1 Work Allocation:
+	• Complete all assigned tasks within the stipulated timelines.
+	• Communicate proactively with managers if additional time or support is required.
+
+2.2 Planner Updates:
+	• Regularly update assigned tasks in the project management tool (Planner).
+	• Break tasks into smaller, actionable steps for clarity and efficiency.
+
+2.3 Time Tracking:
+	• Log work hours accurately and submit time-tracking reports, if required.
+
+
+3. Communication
+3.1 Internal Communication:
+	• Use designated channels (Teams) for internal communication.
+	• Respond to messages, emails, and requests promptly.
+
+3.2 Client Communication:
+	• Follow communication protocols when interacting with clients.
+	• Ensure all communications are professional, clear, and concise.
+
+3.3 Reporting:
+	• Provide daily or weekly status updates to your reporting manager as required.
+	• Report any issues or blockers that may affect task completion immediately.
+
+
+4. Performance and Growth
+4.1 Skill Development:
+	• Participate in training sessions and upskill programs offered by the organization.
+	• Stay updated on the latest tools, technologies, and trends relevant to your role.
+
+4.2 Performance Reviews:
+	• Attend performance review meetings and actively seek feedback for improvement.
+	• Set personal goals aligned with organizational objectives and work towards achieving them.
+
+
+5. Collaboration and Teamwork
+5.1 Team Participation:
+	• Actively participate in team meetings, brainstorming sessions, and collaborative projects.
+	• Share knowledge and expertise to contribute to team success.
+
+5.2 Cross-Team Coordination:
+	• Coordinate with other teams or departments as required for project execution.
+	• Maintain a positive and cooperative attitude in all interactions.
+	• All employees are required to regularly monitor their official email and Microsoft Teams channels during working hours.
+	• Important communications must be acknowledged promptly using a reply, reaction, or confirmation message as applicable.
+	• Action items assigned through email or Teams must be responded to within the expected timelines.
+	• In case of unavailability, employees must inform their reporting manager in advance.
+
+
+6. Compliance and Security
+6.1 Policy Adherence:
+	• Comply with all company policies, including confidentiality, data protection, and workplace safety.
+
+6.2 IT and Security Protocols:
+	• Use organizational devices and software responsibly.
+	• Avoid unauthorized access, sharing, or misuse of company data.
+
+
+7. Feedback and Suggestions
+7.1 Feedback Channels:
+	• Use formal channels to provide constructive feedback about processes, policies, or workplace concerns.
+	• Suggest ideas for process improvements or innovation that benefit the organization.
+
+
+Add Ons to SOP
+
+Tuesday, February 25, 2025
+3:51 PM
+
+Standard Practices
+	• Attend daily standup meetings to discuss progress and roadblocks.
+	• Be punctual for meetings, come prepared, and contribute actively.
+	• Maintain proper documentation of all work and save files in designated locations.
+
+
+Key Performance Indicators (KPIs)
+	• Task completion rate and adherence to deadlines.
+	• Quality of work delivered.
+	• Collaboration and teamwork effectiveness.
+	• Professional conduct and communication.
+
+
+Review and Updates
+	• This SOP should be reviewed and updated semi-annually to reflect changes in organizational policies or operational procedures.
+	• By following this SOP, employees can ensure their work aligns with the organization's standards, contributing to personal and organizational success.
+
+Bi-Weekly Review
+
+Tuesday, February 25, 2025
+3:57 PM
+
+Objective:
+To establish a structured system for evaluating employee performance, providing constructive feedback, and ensuring alignment with organizational goals on a bi-weekly basis.
+
+Bi-Weekly Review: Focuses on short-term task completion, productivity, and immediate challenges.
+
+Review Process: 
+1. Self-Evaluation:
+	• Employees submit a brief weekly report highlighting tasks completed, challenges faced, and planned tasks for the next week.
+
+2. Manager Review:
+	• The manager evaluates the weekly report, compares it with planned deliverables, and provides immediate feedback.
+
+3. Feedback and Next Steps:
+	• Discuss areas for improvement and set goals for the upcoming week.
+	• Highlight any blockers or support needed from the team or management.
+
+
+Monthly Review
+
+Tuesday, February 25, 2025
+4:08 PM
+
+Objective:
+To establish a structured system for evaluating employee performance, providing constructive feedback, and ensuring alignment with organizational goals on a bi-weekly basis.
+Monthly Review: Evaluates overall performance, growth, and contribution to long-term objectives.
+
+Review Process: 
+1. Performance Summary:
+	• Employees submit a detailed summary of monthly tasks, accomplishments, and contributions.
+
+2. Manager Evaluation:
+	• Assess employee performance based on the monthly review criteria.
+	• Identify patterns, strengths, and areas for improvement from weekly reviews.
+
+3. One-on-One Review Meeting:
+	• Discuss achievements, challenges, and growth opportunities with the employee.
+	• Provide constructive feedback and set objectives for the next month.
+
+4. Action Plan:
+	• Develop an actionable plan for the next month, focusing on skill enhancement, goal setting, and resource allocation.
+
+
+Add Ons to Review
+
+Tuesday, February 25, 2025
+4:12 PM
+
+Feedback Delivery:
+	• Focus on actionable points rather than general comments.
+	• Highlight specific examples of achievements and areas of improvement. 
+	• Encourage two-way communication to understand employee concerns or suggestions.
+
+
+Outcomes of Reviews: 
+Recognition and Rewards:
+	• Recognize top performers with verbal praise, certificates, or bonuses.
+
+Performance Improvement Plans (PIP):
+	• Employees scoring below 3 consistently may be placed on a PIP with clear improvement targets and timelines.
+
+Career Development:
+	• Use review outcomes to identify candidates for promotions, training programs, or role transitions.
+
+This system ensures regular performance tracking, provides opportunities for growth, and aligns employee efforts with organizational goals.
+
+CN Core Values
+
+Friday, January 2, 2026
+1:39 PM
+
+1. Customer Obsession
+Give customers the highest priority in every decision.
+ Understand their needs deeply and consistently strive to fulfill and exceed expectations.
+2. Ownership
+Act on behalf of the company at all times.
+ Take responsibility for outcomes, think long-term, and drive results with accountability.
+3. Invent and Simplify
+Innovate continuously while keeping solutions simple and practical.
+ Eliminate complexity and create efficient, straightforward processes.
+4. Are Right, A Lot
+Make informed decisions based on data, experience, and thoughtful judgment.
+ Encourage transparency and ensure everyone stays informed and aligned.
+5. Learn & Be Curious
+Commit to continuous growth and learning.
+ Stay curious, explore new possibilities, and evolve with changing environments.
+6. Hire & Develop the Best
+Hire ethically by selecting talented individuals who align with company values.
+ Invest in people through strategic development, mentorship, and continuous improvement.
+7. Insist on the Highest Standards
+Raise the bar consistently by demonstrating productivity, quality, and excellence in execution.
+8. Think Big
+Set ambitious goals and embrace visionary thinking.
+ Pursue ideas that create long-term impact and innovation.
+9. Bias for Action
+Speed is valuable.
+ Prefer action over inaction and learn quickly through execution.
+10. Frugality
+Achieve more through resourcefulness and smart utilization of available resources.
+11. Earn Trust
+Build lasting trust with customers, partners, and employees through integrity, transparency, and reliability.
+12. Dive Deep
+Seek deep understanding before making decisions.
+ Analyze details thoroughly and focus on root causes.
+13. Unity
+Promote teamwork and value the contribution of every individual toward shared success.
+14. Have Backbone; Disagree & Commit
+Respectfully challenge decisions when necessary.
+ Once a decision is made, commit fully and execute with alignment.
+15. Collaboration
+Work closely with internal teams and external partners to achieve common goals and mutual success.
+
+Onboarding Checklist
+
+Monday, March 16, 2026
+12:55 PM
+
+This checklist ensures a smooth onboarding experience for new employees, helping them integrate quickly into the organization while ensuring all administrative, technical, and compliance steps are completed.
+
+
+1. Pre-Joining Preparation (Before Day 1)
+
+Offer & Documentation:-
+• Issue the formal Offer Letter and receive signed acceptance.
+• Send Employment Agreement / NDA.
+• Offer Letter Mail Response with Signed NDA
+•  Collect required documents:
+	i. Government ID / Passport
+	ii. Address proof
+	iii. Educational certificates
+	iv. Previous employment documents
+	v. PAN / Tax details (if applicable)
+	vi. Bank account details
+	vii. Passport-size photographs
+	viii. Background verification initiation (if applicable).
+	
+Internal Setup:-
+• Create employee profile in HRMS.
+• Assign Employee ID.
+• Add employee to payroll system.
+• Prepare employment contract records.
+
+IT & Workspace Setup:-
+• Create official company email account.
+• Provide access to internal tools (Slack, Teams, Jira, CRM, etc.).
+• Set up system login credentials.
+• Add the Joiner in respective Channels and Groups.
+• Prepare laptop, workstation, or other hardware.
+• Configure VPN or remote access if required.
+
+Team Preparation
+• Notify team and stakeholders about the new joiner.
+• Assign a buddy or mentor for the first few weeks.
+• Schedule onboarding meetings.
+
+
+2. First Day Onboarding
+
+Welcome & Introduction
+• HR welcome session on Confluence.
+• Introduction to company culture, mission, and values.
+• Overview of company structure and key teams.
+• Team introduction meeting.
+
+HR Formalities
+• Verification of submitted documents.
+• Completion of HR forms and compliance documentation.
+• Payroll and benefits explanation.
+• Review of employment policies.
+• Completion of Employment Form 1o1.
+
+IT Setup Confirmation
+• Verify system login access.
+• Confirm access to all required tools and platforms.
+• Security briefing (password policy, cybersecurity awareness).
+
+Workplace Orientation
+• Office tour (if onsite).
+• Introduction to facilities and amenities.
+• Explain attendance and leave management system.
+
+
+3. First Week Activities
+
+Role & Expectations
+• Role-specific orientation by manager.
+• Review job responsibilities and expectations.
+• Explain reporting structure.
+• Share KPIs and performance goals.
+
+Training & Knowledge Transfer
+• Product or service training.
+• Tool and system training.
+• Internal workflow processes.
+
+Compliance & Policy Training
+• Information security policies.
+• Code of conduct.
+• Data privacy and confidentiality guidelines.
+
+Team Integration
+• Assign initial tasks.
+• Introduce ongoing projects.
+• Schedule regular check-ins with the manager.
+
+
+4. First Month Integration
+
+Performance Alignment
+• Define short-term objectives.
+• Provide project assignments.
+• Conduct regular progress check-ins.
+
+Training Completion
+• Complete mandatory training modules.
+• Access knowledge base or documentation.
+
+Feedback Session
+• HR check-in to review onboarding experience.
+• Manager feedback on initial performance.
+• Address questions or concerns.
+
+
+5. End of Probation (If Applicable)
+• Conduct formal probation review.
+• Evaluate performance and cultural fit.
+• Confirm role continuation or improvement plan.
+• Update employment status in HR systems.
+• Send Probation Completion Mail.
+
+
+6. Compliance & Record Management
+• Store employee documents securely.
+• Ensure tax and payroll compliance.
+• Maintain signed policy acknowledgments.
+
+
+Optional Enhancements (Modern Onboarding Practices)
+• Pre-joining welcome email and onboarding kit.
+• Company swag or welcome package.
+• Digital onboarding portal.
+• 30-60-90 day success plan.
+• Employee engagement activities.
+Manager onboarding checklist
+
+
+Exit Checklist
+
+Monday, March 16, 2026
+3:45 PM
+
+
+
+1. Purpose
+This document defines the standard process for managing employee exits in a structured, compliant, and professional manner. The objective is to ensure smooth transition of responsibilities, protection of company assets and data, proper closure of employment obligations, and accurate Full-and-Final (FNF) settlement.
+
+
+2. Scope
+This policy applies to all employees of CloudNexus including:
+• Full-time employees
+• Contract employees
+• Probationary employees
+• Interns and consultants (where applicable)
+The procedure covers voluntary resignation, termination, contract completion, retirement, and mutual separation.
+
+
+3. Exit Types
+Exit Type	Description
+Resignation	Employee voluntarily leaves the organization.
+Termination	Employment ended by company due to performance, misconduct, or business reasons.
+Contract Completion	Employment ends upon completion of agreed contract period.
+Retirement	Employee exits upon reaching retirement eligibility.
+Mutual Separation	Exit agreed mutually between employee and company.
+
+
+4. Roles & Responsibilities
+
+4.1 Employee
+• Submit resignation formally via HRMS/email.
+• Serve notice period as per employment contract.
+• Complete knowledge transfer.
+• Return company assets.
+• Clear all dues and obligations.
+
+4.2 Reporting Manager
+• Acknowledge resignation.
+• Plan transition and handover.
+• Approve knowledge transfer completion.
+• Provide final performance feedback.
+
+4.3 Human Resources (HR)
+• Validate exit request.
+• Initiate exit workflow.
+• Conduct exit interview.
+• Coordinate departmental clearances.
+• Process documentation and FNF settlement(only for people serving Notice Period).
+
+4.4 IT Department
+• Secure company data.
+• Revoke system access.
+• Recover devices and licenses.
+
+4.5 Finance Department
+• Calculate Full & Final settlement.
+• Validate deductions and payments.
+• Release settlement payment.
+
+
+5. Exit Process Workflow
+
+Step 1: Resignation Submission
+• Employee submits resignation through HRMS or official email.
+• HR acknowledges within 2 working days.
+• Notice period automatically calculated as per contract.
+
+
+Step 2: Notice Period Management
+
+5.2.1 Notice Period Rules
+• Standard notice period: 90 days.
+• Employee must continue duties during notice period.
+• Leave during notice period requires manager approval.
+
+5.2.2 Early Release / Buyout
+• Employee may request early release.
+• Approval required from Manager and HR.
+• Salary equivalent to unserved notice may be deducted or adjusted.
+
+5.2.3 Responsibilities During Notice Period
+• Complete assigned tasks.
+• Support replacement hiring.
+• Prepare documentation and handover materials.
+
+
+Step 3: Knowledge Transfer & Handover
+Employee must complete:
+• Project documentation.
+• Client communication transition.
+• Access credentials transfer (securely).
+• Status reports and pending tasks list.
+• Training sessions for replacement/team.
+Manager must certify completion before clearance approval.
+
+
+6. Asset Return & Access Revocation
+
+6.1 Company Assets
+Employee must return:
+• Laptop/Desktop
+• Mobile devices
+• ID card & access badge
+• Security tokens
+• SIM cards
+• Documents or confidential files
+• Any other company-owned property
+Condition verification must be recorded by HR.
+
+6.2 System Access Closure
+• Disable email access.
+• Revoke software licenses.
+• Remove VPN access.
+• Archive employee mailbox.
+• Transfer ownership of files and repositories.
+• Revoke all the Access from Company Infra. 
+• Eradicate the resource from all Platforms, Channel and Groups. 
+
+
+7. Exit Interview
+HR will conduct an exit interview to:
+• Understand employee feedback.
+• Identify organizational improvements.
+• Capture retention insights.
+• Document reasons for leaving.
+Participation is encouraged but optional.
+
+
+8. Full & Final (FNF) Settlement
+
+8.1 Components Included
+Earnings
+• Salary up to Last Working Day (LWD)
+• Leave encashment (if applicable)
+• Incentives/commissions due
+• Bonus (as per policy eligibility)
+• Expense reimbursements
+
+Deductions
+• Notice period recovery (if applicable)
+• Loan or salary advances
+• Asset damage or non-return
+• Statutory deductions
+• Other company liabilities
+
+8.2 FNF Calculation Process
+1. HR confirms clearance from all departments.
+2. Attendance finalized till LWD.
+3. Leave balance calculated.
+4. Finance prepares settlement sheet.
+5. Employee receives settlement statement.
+6. Payment processed via payroll/bank transfer.
+
+
+8.3 Settlement Timeline
+• FNF settlement will be processed within 5-20 working days from Last Working Day, subject to clearance completion.
+
+
+9. Exit Documentation Issued
+Upon successful completion:
+• Relieving Letter
+• Experience Letter
+• Final Payslip
+• FNF Settlement Statement
+• Service Certificate (if applicable)
+Documents will be issued digitally via HRMS/email.
+
+
+10. Compliance & Confidentiality
+• Employee remains bound by NDA and confidentiality obligations after exit.
+• Intellectual property created during employment remains company property.
+• Unauthorized data retention may lead to legal action.
+
+
+11. Clearance Approval Matrix
+Department	Approval Required	Completed (Y/N)
+Reporting Manager	Knowledge Transfer	
+IT	Asset & Access Clearance	
+Admin	Facilities Clearance	
+Finance	Financial Clearance	
+HR	Final Approval	
+
+
+12. Record Management
+HR will securely store:
+• Exit forms
+• Settlement records
+• Interview feedback
+• Clearance approvals
+Retention period: 3 years (as per legal compliance).
+
+
+13. Exceptions
+Any deviation from this policy requires written approval from HR Head or Senior Management.
+
+
+14. Policy Review
+This policy will be reviewed annually or when organizational or legal changes occur.
+
+
+CN Founder's Office
+
+Monday, March 16, 2026
+4:04 PM
+
+Please refer to the link below for a better view of the CN Founder’s Office members:-
+Know Your Team
+
+
+👤 Kaustubh Singh
+						
+
+Job Title: Founder & CEO
+Department: Founder’s Office
+Location: Hyderabad
+Contact: +91 92010 04208
+Date of Joining: 08 Dec 2023
+Time Zone: Full-time
+
+Key Skills & Expertise
+—
+
+Professional Introduction
+—
+
+👤 Yash
+
+						
+							
+							
+Job Title: Chief Technology Officer (CTO)
+Department: Founder’s Office
+Location: Bhopal, MP
+Contact: 9098964288
+Date of Joining: 18 Jan 2025
+Time Zone: Full-time
+
+Key Skills & Expertise
+	1. Technology Strategy & Vision
+	2. System Architecture & Scalable Solutions
+	3. Data Engineering & Advanced Analytics
+	4. Cloud Computing & Infrastructure
+	5. AI/ML Integration & Innovation
+	6. Team Leadership & Mentorship
+	7. Product Development & Lifecycle Management
+	8. Stakeholder Management & Business Alignment
+
+Professional Introduction
+I’m a passionate technologist currently working as the CTO, where I focus on building scalable solutions and driving innovation. A lot of my mindset comes from being a huge Lionel Messi and FC Barcelona fan—I believe in consistency, teamwork, and always striving to perform at the highest level.
+From following football with dedication to leading technology initiatives, I’ve learned to combine strategic thinking with a hands-on approach to solve real problems. I enjoy learning new things, working with strong teams, and building solutions that make a meaningful impact on the organization’s growth.
+
+
+👤 Aryan Patel
+														
+
+Job Title: RevOps
+Department: Revenue Operations
+Location: Hyderabad
+Contact: +91 6263774189
+Date of Joining: 20 Jan 2025
+Time Zone: Full-time
+
+Key Skills & Expertise
+
+	1. Time Management & Productivity
+	2. Problem-Solving & Analytical Thinking
+	3. Ownership Mindset & Accountability
+	4. Revenue Growth Strategy
+	5. Process Optimization & Efficiency
+	6. Cross-Team Coordination
+	7. Performance Monitoring & Reporting
+	8. Business Operations & Execution
+
+Professional Introduction
+I’m a part of the RevOps (Revenue Operations) team, where I focus on solving operational challenges and driving consistent revenue growth for the company. My role involves identifying gaps, improving processes, and ensuring smooth coordination across different teams.
+I actively monitor monthly performance, work towards achieving sustainable growth, and ensure effective management of ongoing projects. I also contribute to securing new opportunities and continuously optimizing business efficiency to support overall organizational success.
+
+
+👤 Satyam Tiwari
+
+															
+
+Job Title: Revenue Operations (RevOps)
+Department: Founder’s Office
+Location: Hyderabad
+Contact: 8305412608
+Date of Joining: 21 Jul 2025
+Time Zone: Full-time
+
+Key Skills & Expertise
+	1. Revenue Operations (RevOps)
+	2. Process Optimization
+	3. Data Analysis & Metrics
+	4. Pipeline & Performance Management
+
+Professional Introduction
+A driven RevOps professional focused on aligning marketing, sales, and customer success to accelerate growth. Committed to building scalable systems, optimizing processes, and leveraging data to contribute strategically to the organization’s success.
+
+Catalyst (RevOps) 
+
+Monday, March 16, 2026
+4:03 PM
+
+
+
+👤Aryan Patel
+
+
+
+Job Title:  Revenue Operations (RevOps)
+Location: Bhopal, MP
+Contact: 6263774189
+Date of Joining: 20 January, 2025
+Time Zone: Full Time
+
+Key Skills & Expertise
+I have a strong focus on time management, problem-solving, and curiosity, along with an ownership mindset. I consistently look for ways to drive revenue growth and ensure that I focus on the most effective and high-impact activity
+
+Professional Introduction
+I am part of the RevOps (Revenue Operations) team, where my primary focus is on solving operational challenges and driving consistent revenue growth for the company. I work closely on identifying gaps, improving processes, and ensuring smooth coordination across teams.
+
+ I actively monitor monthly performance, focus on achieving sustainable growth, and ensure proper management of ongoing projects. Additionally, I contribute to securing new projects and optimizing overall business efficiency.
+
+
+👤Ritu Waghmare
+
+
+
+Job Title:  Revenue Operations (RevOps)
+Location: Bhopal, MP
+Contact: 7999004564
+Date of Joining: 19 May, 2025
+Time Zone: Full Time
+Date of Birth: 20 Mar 2003
+Key Skills & Expertise
+• Revenue Operations Management
+• Team Management 
+• Human Resource Coordination
+• Problem-Solving & Decision Making
+
+Professional Introduction
+I’m currently working as a RevOps, where I manage revenue operations along with key HR responsibilities and Revenue responsibilities. My role also involves handling the team and ensuring that day-to-day operations run smoothly.
+I enjoy taking ownership of my work and balancing multiple responsibilities effectively. I take pride in my management skills, my ability to stay organized, and to delivering quality work.
+
+
+👤Satyam Tiwari
+
+
+
+Job Title: Revenue Operations (RevOps)
+Location: Hyderabad MP
+Contact: 8305412608
+Date of Joining: 21 July, 2025
+Time Zone: Full-time
+Date of Birth: 
+Key Skills & Expertise
+• Revenue Operations (RevOps)
+• Process Optimization
+• Data Analysis & Metrics
+• Pipeline & Performance Management
+
+Professional Introduction:
+A driven RevOps professional focused on aligning marketing, sales, and customer success to accelerate growth. Committed to building scalable systems, optimizing processes, and leveraging data to contribute strategically to the organization’s success.
+
+
+Sakshi Ughade
+
+				
+
+
+Job Title: HR Executive
+Location: Bhopal, MP
+Contact: 8305092236
+Date of Joining: 16 April 2026
+Time Zone: Full-time
+Date of Birth: 09-09-2003
+
+Key Skills & Expertise
+• Human Resource Management
+• Talent Acquisition & Recruitment
+• Employee Onboarding & Offboarding
+• Payroll & Attendance Management
+• Employee Engagement & Relations
+• Performance Management
+• HR Operations & Administration
+• HRMS & Documentation
+• Problem-Solving & Decision-Making
+Professional Introduction :
+I’m currently working as an HR Executive, responsible for managing end-to-end HR operations, including talent acquisition, recruitment, onboarding, employee engagement, attendance management, payroll coordination, and performance management. Along with HR responsibilities, I also handle office administration and operational activities, ensuring smooth day-to-day office functioning, workplace coordination, resource management, and employee support.
+My role involves coordinating with different teams, addressing employee queries, implementing HR policies, maintaining employee records, and overseeing administrative tasks. I enjoy taking ownership of responsibilities, managing multiple tasks efficiently, and ensuring a productive and well-organized work environment. I take pride in my communication, coordination, problem-solving, and management skills.
+
+
+Sajal Rajput
+
+					
+Job Title: RevOps Intern
+Location: Bhopal, MP
+Contact: 700855284
+Date of Joining: 28 Oct 2026
+Time Zone: Full-time
+Date of Birth: 30-Jan-2004
+
+Key Skills & Expertise
+
+• Revenue Operations (RevOps)
+• Business Operations & Coordination
+• Teamwork & Collaboration
+• Task Management
+• Client Relationship Management
+• Organizational Skills
+• Responsibility & Accountability
+• Sales and Revenue Management
+
+
+Professional Introduction :
+
+I am Currently working as a Revenue Operations (RevOps) Intern, with an understanding of revenue management, business operations, and coordination. Skilled in time management, communication, teamwork, problem-solving, and multitasking. A quick learner with a helpful and positive attitude, strong organizational skills, and the ability to adapt to new challenges. Capable of managing responsibilities efficiently, coordinating with team members, maintaining professional relationships, and contributing towards organizational goals. Always eager to learn new skills and improve professionally.
+
+Sanskriti Biswas
+
+
+				
+ 
+	• Designation: Business Development Associate Trainee
+	• Date of Birth: 03 November 2004
+	• Joining Date: 02 December 2026
+	• Office Location: Bhopal
+	• Contact: 8817212668 
+	
+Key Skills & Expertise
+ 
+	• Business Development & Client Relationship Management
+	• Effective Verbal and Written Communication
+	• Market Research and Business Analysis
+	• Lead Generation and Client Acquisition
+	• Analytical Thinking and Problem-Solving
+	• Team Collaboration and Coordination
+	• Adaptability and Time Management
+	• Understanding of IT Services and Technology Domains
+	• Financial Modelling and Valuation – Foundational Knowledge
+	 
+Professional Introduction :
+ 
+A dedicated and growth-oriented management professional with an academic background in Commerce and an MBA specialization in Finance and Marketing. Possesses a strong foundation in business management, financial concepts, marketing strategies, and client relationship management. Demonstrates effective communication, analytical thinking, interpersonal, and problem-solving skills, with a keen interest in business development, emerging technologies, and strategic business operations. Committed to continuous learning, professional excellence, and contributing to organizational growth through effective collaboration and a result-oriented approach.
+
+
+
+
+Job Title: Sales and Marketing Intern
+Location:  Hyderabad, Telangana
+Contact number : 6281666292
+Date of joining:  28 September 2026
+Time Zone: Morning
+Date of Birth: 12 November 2005
+
+Key Skills & Expertise
+
+• Leadership Skills
+• Presentation Skills
+• Business Development
+• Lead Generation and Prospecting
+• Market Research and Competitor Analysis
+• Digital Marketing Strategies
+• Social Media Marketing
+• Search Engine Optimization (SEO)
+• Content Marketing and Strategy
+• Customer Relationship Management
+• Analytical and Problem-Solving Skills
+• Teamwork and Collaboration
+• Adaptability and Quick Learning
+• Excel Reporting and Data Analysis
+
+
+Professional Introduction :
+
+I am a BBA graduate from KL University with a specialization in Digital Marketing. I am a motivated, responsible, and quick-learning individual with a strong interest in sales, marketing, business development, and building professional relationships.
+Currently, I am working as a Sales and Marketing Intern at CloudNexus, where I am gaining practical exposure to business development, lead generation, prospecting, client engagement, and marketing activities. I am developing my skills in identifying potential clients, researching target audiences, and supporting business growth initiatives.
+I also have previous internship experience in Supply Chain Management at Zepto, where I gained practical exposure to operational coordination, Excel reporting, inventory tracking, and cross-functional teamwork.
+I am adaptable, eager to learn new technologies and business strategies, and committed to continuously improving my professional skills while contributing positively to the organization's growth.
+
+
+Aashi Sharma
+
+			
+
+Job Title: Business Development Associative Trainee
+Location: Bhopal 
+Contact no.: 8085297559
+Date of joining: 02 Jan 2026
+Time Zone: Morning
+Date of Birth: 16 March 2006
+
+Professional Skills:
+ 
+•  Leadership Skills
+•  Presentation Skills
+•  Interpersonal Skills
+•  Problem-Solving Skills
+•  Communication Skills
+•  Teamwork and Collaboration
+•  Adaptability and Quick Learning
+•  Recruitment and Candidate Coordination
+ 
+Professional Introduction : 
+I am a BBA student specializing in Human Resources and Marketing. I am a motivated, responsible, and quick-learning individual with a strong interest in communication, business development, and professional growth.
+I have internship experience in HR and Recruitment at Job Update India, where I gained practical exposure to candidate sourcing, resume screening, telephonic interviews, interview coordination, and team coordination.
+I am adaptable, eager to learn new skills, and committed to improving my professional abilities while contributing positively to the organization's growth.
+
+
+Designation: Business Development Associate Trainee
+Date of Birth: 09 Jan 2006
+Joining Date: 01 December 2026
+Office Location: Hyderabad 
+Contact: 9052392788
+
+
+Professional Skills:
+
+•  Business Development & Client Relationship Management
+•  Sales Strategy and Business Development
+• Lead Generation and Client Acquisition
+• Customer Engagement and Relationship Building
+• Negotiation and Persuasion Skills
+• Problem-Solving and Analytical Thinking
+• Team Collaboration and Coordination
+
+Professional Introduction : 
+
+Ambitious and results-driven B.Tech Computer Science student with a strong interest in Business Development, Sales Strategy, Client Relationship Management, and Business Operations. Equipped with effective communication, interpersonal, analytical, and problem-solving abilities, with a keen understanding of customer engagement, lead generation, market research, and client acquisition.
+
+Possess a proactive and growth-oriented mindset, with the ability to understand business requirements, identify potential opportunities, build professional relationships, and contribute towards organizational objectives. Interested in developing business strategies, understanding customer needs, supporting sales initiatives, and creating long-term client relationships.
+
+A quick learner with strong adaptability, professional discipline, and a collaborative approach to teamwork. Committed to taking ownership of assigned responsibilities, achieving measurable targets, continuously improving professional capabilities, and contributing to sustainable business growth. Eager to learn from experienced professionals and develop into a valuable contributor to the organization’s success.
+
+
+Soumya Saxena
+
+Job title: BDA Trainee
+ Location: Bhopal
+ Contact: 9109181668
+ Date of joining: 2 December 2026
+ Time zone: Morning
+ Date of birth: 31 January 2006
+
+Key Skills & Expertise
+
+ •Teamwork & Adaptability
+ •Conflict Sensitivity & Tact
+ •Problem Solving
+ •Active Listening
+ •Leadership skills
+ •Time Management
+ •Written & Verbal Communication
+
+Professional Introduction :
+I’m Soumya Saxena, joining the team as a Business Development Associate. I’m currently in my final BBA at Sage University here in Bhopal, and over the past year, I’ve gained hands on experience in client outreach, business development and HR roles. I love connecting with people, helping in organisational growth, and getting things done effectively and efficiency. I’m looking forward to helping bring in new opportunities and building strong client relationships alongside you all.
+
+
+
+
+Ariba
+
+Monday, March 16, 2026
+4:03 PM
+
+												   Know Your Team
+
+
+
+👤 Saurabh Thakur
+
+Job Title: Ariba Team Lead-  Associate DevOps Engineer 2
+Department: Ariba Team
+Location: Bhopal, MP
+Contact: 8305229712
+Date of Joining: 01 May 2025
+Time Zone: Night Shift
+Key Skills & Expertise
+Category	Skills / Technologies
+DevOps & Cloud Engineering	DevOps Architecture, CI/CD Pipeline Design, Cloud Infrastructure Management
+
+Professional Introduction
+Hey this side saurabh I have total 1+ years of experience working as a devops and cloud engineer
+
+👤Raj Singh 
+
+Job Title: Associate DevOps Engineer – Ariba
+Department: Ariba Team
+Location: Bhopal, MP
+Contact: 6201411847
+Date of Joining: 12 May 2025
+Time Zone: Night Shift
+
+Key Skills & Expertise
+Category	Skills / Technologies
+Cloud Infrastructure	AWS
+Containerization	Docker
+Container Orchestration	Kubernetes
+Version Control	GitHub
+CI/CD	CI/CD Pipelines
+Infrastructure as Code	Terraform
+GitOps Deployment	ArgoCD
+Operating Systems	Linux (System Administration)
+
+Professional Introduction
+My name is  Raj Singh, a DevOps Engineer currently based in Bhopal. I am originally from Dhanbad, Jharkhand. I have completed my B.Tech from Sagar Institute of Science, Technology and Engineering (2022–2025).I have hands-on experience in cloud infrastructure, automation, and deployment pipelines using AWS, Docker, Kubernetes, and Terraform. I specialize in CI/CD and GitOps practices with tools like GitHub and ArgoCD, and I am passionate about building scalable systems and optimizing deployment workflows.
+			
+
+👤Farhaj Qureshi
+
+
+Job Title: Associate DevOps Engineer – 1
+Department: Ariba
+Location: Bhopal, India
+Contact: 9301954742
+Date of Joining: 21 July 2025
+Time Zone: Morning Shift
+
+Key Skills & Expertise
+Category	Skills / Technologies
+Operating Systems	Linux
+Cloud Platforms	AWS
+Containerization	Docker
+Container Orchestration	Kubernetes
+Infrastructure as Code	Terraform, Ansible
+Monitoring & Observability	Prometheus, Grafana
+Version Control	Git, GitHub, GitLab
+CI/CD Tools	GitHub Actions, GitLab CI/CD, Jenkins, Azure DevOps
+Databases	MongoDB, PostgreSQL
+Programming Languages	JavaScript, TypeScript, Python
+Frontend Development	React, Next.js
+Backend Development	Node.js, Express.js
+
+Professional Introduction
+I am a Senior DevOps Engineer with strong expertise in cloud platforms, containerization, and automation. Skilled in AWS, Kubernetes, Docker, Terraform, and CI/CD tools, I design and manage scalable, secure, and high-performance infrastructure. I focus on building scalable, reliable, and secure systems while streamlining development and deployment workflows.
+	
+	
+👤 SAMBHAV SINGH CHOUHAN 
+
+Job Title: Associate DevOps Engineer – 1
+Department: Ariba Team
+Location: Bhopal, India
+Contact: 9165146880
+Date of Joining: 20 November 2025
+Time Zone: Morning Shift
+
+Key Skills & Expertise
+Category	Skills / Technologies
+Version Control	GitHub
+Cloud Platforms	AWS, Azure
+CI/CD Tools	Jenkins
+Containerization	Docker
+
+Professional Introduction
+DevOps Engineer with practical experience in cloud platforms and automation tools including Terraform, Git, GitHub, Jenkins, AWS, and Azure. Skilled in implementing CI/CD pipelines, managing infrastructure as code, and improving deployment efficiency through automation. Passionate about optimizing development and operations workflows, ensuring reliability, scalability, and continuous delivery in modern cloud environments.
+ 
+👤Harsh Jaiswal
+
+Job Title: Associate DevOps Engineer 1
+Department: DevOps
+Location: Bhopal, Madhya Pradesh, India
+Contact: +91 8109425301 
+Date of Joining: 01 December 2025
+Time Zone: Night Shift
+
+Key Skills & Expertise
+Category	Skills / Technologies
+Cloud Platforms	AWS, GCP, Azure
+DevOps Tools & Practices	CI/CD, Kubernetes, Terraform, DevSecOps
+Monitoring & QA	QA Testing
+Development	Spring Boot, React.js
+
+👤 Shaunak  Ondare   
+
+Job Title: Associate DevOps Engineer 1
+Department: Ariba
+Location: Bhopal, MP
+Contact: 9022384061 
+Date of Joining: 09 March 2026
+Time Zone: Night Shift
+
+Key Skills & Expertise
+Category	Skills / Technologies
+Operating System	Linux
+Cloud Platform	AWS
+Version Control	Git
+CI/CD Tools	Jenkins, CI/CD
+Containerization	Docker
+Container Orchestration	Kubernetes
+Infrastructure as Code	Terraform
+Code Quality & Security	SonarQube
+
+Professional Introduction
+	 Hi, I’m a DevOps Trainee on the Ariba Team who enjoys working with cloud and automation. I like exploring tools like Linux, AWS, Docker, Kubernetes, and Jenkins, and learning how everything connects to make systems run smoothly. I’m always curious to learn new things, improve workflows, and collaborate with the team. Outside of work, I enjoy experimenting with tech and picking up new skills along the way.
+
+
+Professional Introduction
+	My name is Diksha Turkar, and I am working as a DevOps Trainee with a strong interest in cloud computing, automation, and infrastructure management. I have hands-on experience with tools such as Docker, Terraform, Git, and CI/CD pipelines. I enjoy learning new technologies and building efficient deployment workflows, and I am passionate about improving development and operations processes through automation and modern DevOps practices.
+	
+👤 Prashant Choudhary
+
+
+Job Title: Associate DevOps Engineer 1
+Department: Ariba
+Location: Bhopal, India
+Contact: +91 9522587262
+Date of Joining: 01 April 2026
+Time Zone: Morning Shift (IST)
+
+
+Key Skills & Expertise
+Category	Skills / Technologies
+Programming & Scripting	Python, Shell Scripting, YAML
+Containerization	Docker
+Orchestration	Kubernetes, Helm
+Infrastructure as Code	Terraform
+Cloud Platform	AWS (EKS, EC2, S3, ALB), Azure Kubernetes Service
+Version Control	Git, GitHub
+CI/CD Tools	GitHub Actions, CI/CD Pipelines, GitOps
+Monitoring & Security	Prometheus, Grafana, Trivy, SonarQube
+Databases & OS	MySQL, Linux
+DevOps Practices	Infrastructure as Code (IaC), DevOps Fundamentals
+
+
+Professional Introduction
+My name is Prashant Choudhary, and I am working as an Associate DevOps Engineer with a strong interest in cloud technologies, automation, and modern DevOps practices. I am currently pursuing B.Tech in Information Technology from Barkatullah University, Bhopal.
+I have hands-on experience with tools and technologies such as AWS, Docker, Kubernetes, Terraform, Git, and CI/CD pipelines. I enjoy building projects, learning new technologies, and understanding how systems work end-to-end. I am particularly interested in optimizing workflows, automating deployments, and improving development and operations efficiency through DevOps practices.
+
+👤 Sangram Rajpoot
+
+Job Title: Associate DevOps Engineer 1
+Department: DevOps
+Location: Bhopal, Madhya Pradesh, India
+Contact: +91 7489405485
+Date of Joining: 01 April 2026
+Time Zone: Night Shift
+
+
+Key Skills & Expertise
+Category	Skills / Technologies
+DevOps Practices	DevOps Fundamentals, CI/CD Pipelines
+Containerization & Orchestration	Docker, Kubernetes
+Version Control	Git, GitHub, GitLab, GitHub Actions
+Operating System	Linux
+Cloud Platform	AWS Fundamentals
+Monitoring & Deployment	Monitoring & Deployment Practices
+Programming Languages	Java (JSE/JEE), JavaScript, SQL
+Backend Technologies	Spring Boot, Spring MVC, Spring Security, Spring Data JPA, REST APIs
+AI & Intelligent Systems	Spring AI, LLMs, RAG
+Databases	MySQL, Redis
+Frontend	HTML5, CSS3, Bootstrap
+Developer Tools	Git, GitHub, IntelliJ IDEA, VS Code, Postman, Docker, Kubernetes, Swagger
+Core Concepts	Data Structures & Algorithms, OOP, Microservices Architecture, Clean Code, Debugging
+
+
+Professional Introduction
+My name is Sangram Rajpoot, and I am working as an Associate DevOps Engineer with a strong interest in cloud technologies, automation, and modern DevOps practices. I have hands-on experience with tools such as Docker, Kubernetes, Git, CI/CD pipelines, and AWS fundamentals.
+Along with DevOps, I also have experience in backend development using Java and Spring Boot, enabling me to understand and manage applications from development to deployment. I enjoy building scalable systems, automating workflows, and improving deployment processes to create efficient, reliable, and production-ready applications.
+
+
+Raj Kushwaha
+
+
+
+Job Title: Associate DevOps Engineer – DevOps Department
+Department: DevOps
+Location: Bhopal, Madhya Pradesh, India
+Contact: +91 6264100725
+Date of Joining: 18 May 2026
+Time Zone: Evening Shift 
+Key Skills & Expertise
+
+Category	Skills / Technologies
+DevOps Practices	DevOps Fundamentals, CI/CD Pipelines, GitOps, Cloud Migration (AWS to OCI)
+Infrastructure as Code (IaC)	Terraform, OpenTofu, env0
+CI/CD & Automation	Jenkins, GitHub Actions, Argo CD
+Containerization & Orchestration	Docker, Kubernetes
+Version Control	Git, GitHub, GitLab
+Operating System	Linux
+Cloud Platform	AWS Fundamentals, OCI Fundamentals, Firebase (Basics)
+Monitoring & Deployment	Datadog, Grafana, Prometheus, Monitoring & Deployment Practices
+Programming Languages	Java (JSE/JEE), JavaScript, SQL
+Backend Technologies	Spring Boot, Spring MVC, Spring Security, Spring Data JPA, REST APIs
+AI & Intelligent Systems	Spring AI, LLMs
+Databases	MySQL
+Frontend	HTML5, CSS3, Bootstrap
+Developer Tools	Git, GitHub, IntelliJ IDEA, VS Code, Postman, Docker, Kubernetes, Swagger
+Core Concepts	Data Structures & Algorithms, OOP, Microservices Architecture, Clean Code, Debugging
+Professional Introduction
+
+Hi, I'm Raj, working as an Associate DevOps Engineer with hands-on experience in cloud infrastructure, automation, and CI/CD workflows. Recently, I have been focused on migrating workloads from AWS to OCI, using Terraform, OpenTofu, and env0 to build and manage infrastructure as code cleanly and reliably.
+Day to day, I work with Docker, Kubernetes, Git, Jenkins, GitHub Actions, and Argo CD across AWS, OCI, and Firebase, using Datadog, Grafana, and Prometheus to monitor cluster and app health. My background in Java, Spring Boot, and MySQL helps me work closely with Spring Boot microservices - making them more secure, reliable under heavy traffic, and cost-efficient to keep AWS bills low.
+
+
+
+Nitin Sarathe
+
+Name: Nitin Sarathe
+Designation: Associate DevOps Engineer Intern
+Contanct No.:9098184163
+Joining Date:15 June 2026
+Date of birth:20 May 2004
+Time Zone : IST – Night Shift
+
+
+Key Skills & Expertise
+
+Category	Skills / Technologies
+Operating Systems	Linux, Windows
+Cloud Platform	AWS
+Version Control	Git, GitHub
+Query Languages	SQL, KQL (Kusto Query Language)
+CI/CD Tools & Automation	GitHub Actions, CI/CD Pipelines
+Monitoring & Observability	Prometheus, Grafana
+Code Quality & Security	SonarQube, Trivy
+Cybersecurity & DevSecOps	Security Detection Engineering, Threat Detection, Security Log Analysis
+Security Operations	Incident Investigation, Detection Automation, Security Validation
+Security Tools & Platforms	Azure DevOps, Azure Data Explorer (Kusto/KQL), AttackBot, AURA
+AI-Assisted Development	GitHub Copilot
+
+Professional Introduction
+
+ I am working as an Associate DevOps Engineer with a strong interest in cloud technologies, infrastructure automation, cybersecurity, and modern DevOps practices. I have hands-on experience with AWS, Linux, Windows, Git, GitHub, GitHub Actions, CI/CD pipelines, and monitoring and security tools such as Prometheus, Grafana, Trivy, and SonarQube.
+Currently, I am working in Security Detection Engineering and DevSecOps, focusing on threat detection, security log analysis, incident investigation, detection automation, and security validation using Azure DevOps, Azure Data Explorer (Kusto/KQL), AttackBot, AURA, and GitHub Copilot.
+I am passionate about automating workflows, strengthening security practices, and building secure, scalable, reliable, and production-ready solutions while continuously expanding my technical expertise.
+
+
+Beyonders
+
+Thursday, December 4, 2025
+1:43 PM
+
+
+Please refer to the link below for a better view of the CN Founder’s Office members:-
+CN Beyonders - Team Directory
+
+
+
+
+🤵 Saurabh Patle
+
+
+
+
+Name:- Saurabh Patle
+Job title:- Development Lead – Software Development Engineer 3
+Location:- Bhopal
+Contact details:- +91 89898 89901
+Date of Birth:- 24 Feb 2004
+Date of joining: 10 Feb 2025
+Time zone shift:- Morning
+ 
+Technical Development Skills
+
+Category	Skills / Technologies
+Programming	Java, Python, JavaScript
+Frameworks	Spring Boot, React, Node.js
+Databases	MySQL, MongoDB
+Tools & Platforms	Git, Docker, Kubernetes
+Cloud Platforms	AWS, Azure, GCP
+Architecture & Development	API Development, Microservices Architecture
+DevOps	CI/CD Pipelines
+
+
+Professional Introduction:
+	 I am a passionate technologist currently working as a Team Lead with the Beyonders Team, where I focus on building scalable solutions, mentoring team members, and driving innovation. My mindset is strongly shaped by my passion for travelling, which has helped me develop adaptability, a broader perspective, and the ability to embrace new challenges. Exploring diverse places and cultures has reinforced my belief in continuous learning, flexibility, and striving for excellence.
+From discovering new destinations to leading technology initiatives, I have cultivated a balance between strategic thinking and hands-on problem-solving. I enjoy exploring emerging technologies, collaborating with high-performing teams, and building impactful solutions that contribute to organizational growth.
+
+
+
+ 
+
+🤵 Naresh Kose
+
+
+ 
+ Name:- Naresh Kose
+Job title:- Software Development Engineer (SDE-1)
+Location:- Bhopal
+Contact details:- +91 96171 18876
+Date of Birth:- 12 Oct 2003
+Date of joining:- 13 Aug 2025
+Time zone shift:- Evening 
+
+Technical Development Skills
+
+	Category	Skills / Technologies
+	Programming & Scripting	Python (FastAPI), JavaScript, Node.js
+	Frontend Development	React.js, Redux, HTML5, CSS3, Responsive Design
+	Backend & API Development	RESTful APIs, FastAPI, Django, Node.js, SoapUI
+	Databases & Data Management	MySQL, PostgreSQL (SQL), MongoDB (NoSQL), Database Design, Query Optimization
+	Tools & DevOps	Git, Jira, CloudWatch
+	
+
+Professional Introduction: 
+Full Stack Developer with experience in frontend as well as backend development. I have worked with technologies like React.js and Angular for building user interfaces, and Node.js and Python (FastAPI, Django) for backend development.
+Databases -working with databases such as MySQL, PostgreSQL, and MongoDB. I am comfortable building end-to-end applications, handling APIs, and working with both SQL and NoSQL databases.
+
+
+🤵 Bhumi Singh
+
+
+
+
+Name:- Bhumi Singh
+Job title:- Software Development Engineer 1
+Location:- Bhopal (pavitra parisar)
+Contact details:- 8827008930
+Date of joining:- 01 Sep 2025
+Date of Birth:- 04 Sep 2004
+Time zone shift:- Morning
+Technical Development Skills
+
+Category	Skills / Technologies
+Programming Languages	Java, JavaScript, TypeScript, SQL
+Backend Technologies	Spring Boot, Microservices, REST APIs
+Frontend & Web	React, Angular, HTML, CSS
+Cloud & DevOps	Docker, AWS
+Databases	MySQL, MongoDB, PostgreSQL
+Tools & Methodologies	Git, Postman
+
+Professional Introduction:
+Hi, my name is Bhumi Singh. I am a Java full-stack developer with hands-on experience in building scalable and efficient applications.
+I have worked as a Backend Developer Intern at Cloud Nexus, where I developed and maintained backend services and APIs, and collaborated on full-stack projects. My core expertise lies in Java, Spring Boot, Microservices, and REST APIs, where I focus on building secure and high-performance backend systems.
+On the frontend side, I work with React, Angular ,HTML, and CSS to create responsive and user-friendly interfaces.
+I am also experienced in working with databases like MySQL and MongoDB, and have hands-on exposure to Docker and AWS for application deployment.
+Additionally, I have built projects like a Medical Job Portal and an AI-powered Assessment System, where I implemented scalable architecture, role-based access control, and efficient data handling.
+
+
+
+🤵 Vasu Sethiya
+
+
+
+ Name:- Vasu Sethiya
+ Job title:- Software Development Engineer 1
+ Location:- Bhopal
+ Contact details:-  9202243645
+ Date of Birth:- 25 Sep 2003
+ Date of joining:- 21 Nov 2025
+ Time zone shift:- Morning
+
+Technical Development Skills
+
+Category	Skills / Technologies
+Programming	Java (Primary – Backend Development), Python, C++, JavaScript
+Frameworks	Spring Boot, Node.js, Express.js, React.js, Angular.js
+Databases	MySQL, MongoDB, DynamoDB, OracleDB
+Messaging & Streaming	Apache Kafka
+Cloud & DevOps	AWS (EC2), Docker, Kubernetes, Cloudinary
+Tools & Platforms	Git, GitHub, Postman, Splunk, MapTiler
+Core Concepts & Architecture	API Development, REST APIs, Microservices Architecture, Event-Driven Architecture, OOP, DSA, DBMS, JWT Authentication, RBAC, API Gateway, Distributed Systems, Redis (Caching), System Design Basics
+
+ Professional Introduction: 
+I am an enthusiastic and dedicated software developer with a strong focus on backend development using Java and Spring Boot. I have hands-on experience in building scalable applications, designing REST APIs, and working with modern architectures like microservices and event-driven systems.
+ 
+Through my practical experience, including my role as an SDE Intern, I have worked on developing backend services, optimizing database performance, and deploying applications using AWS and Docker. I am comfortable working with both relational and NoSQL databases and have experience integrating messaging systems like Kafka for asynchronous communication.
+ 
+I am a quick learner who adapts easily to new technologies and enjoys solving real-world problems through code. I continuously explore modern tools, frameworks, and best practices to improve my development skills. Along with technical expertise, I value teamwork, clean coding practices, and building efficient, maintainable systems.
+
+
+ 
+  
+🤵 Affan Ahmad
+
+
+
+ Name:- Affan Ahmad
+ Job title:- Software Development Engineer 1
+ Location:- Bhopal
+ Contact details:-9135822407
+ Date of Birth:- 05 Mar 2003
+ Date of joining:- 03 Dec 2025
+ Time zone shift:- Night
+
+Technical Development Skills 
+
+Category	Skills / Technologies
+Programming Languages	Java, JavaScript, SQL
+Backend Technologies	Spring Boot, Spring Security, Microservices, REST APIs, JPA, Apache Kafka
+Frontend & Web	React, HTML5, CSS3, JSP, Servlets, React Native, Angular, Tailwind CSS
+Testing & Quality	JUnit, Cucumber, Selenium, SonarQube
+Cloud & DevOps	Docker, Kubernetes, AWS Services, Jenkins, GitHub Actions, CI/CD, Azure DevOps
+Databases	MySQL, PostgreSQL, MongoDB, JDBC
+Tools & Methodologies	Git, GitHub, Maven, Postman, Jira, Agile, SDLC
+AI Tools & IDEs	Codex, Claude, Gemini, Cursor, IntelliJ IDEA
+
+
+ Professional Introduction:
+Hi, I am Affan Ahmad. I have  hands-on experience in full stack and backend development, currently working as a Full Stack Developer Intern at CloudNexus. In this role, I have been supporting BNY (Bank of New York) applications, where I worked on services like rest-collateral-service, general-stats-service, SwiftMessageProcessor, and gcl-trade-processor. My work involves using Java, Spring Boot, Angular, Splunk, GitLab, and CI/CD pipelines to develop features, resolve production issues, and support enterprise-level applications.
+ 
+I have strong knowledge of Java, Spring Boot Microservices, REST APIs, Apache Kafka, MySQL, PostgreSQL, and MongoDB. I am comfortable working on both backend and frontend technologies, and I enjoy building scalable, secure, and maintainable applications. Along with development, I also have experience in production support, debugging, log analysis, and deployment workflows.
+ 
+To strengthen my technical foundation, I earned the Oracle Certified Foundations Associate certification with 95%, and I have also completed certifications in Programming in Java and Spring Boot Microservices. These certifications have helped me improve my understanding of core Java concepts, backend architecture, and enterprise application development.
+ 
+I am passionate about learning new technologies, solving real-world problems, and contributing to impactful software projects. My goal is to grow as a Java Full Stack / Backend Developer and work on systems that are reliable, scalable, and business-focused.
+
+ 
+
+🤵Talib
+
+
+
+ Name:- Talib
+ Job title:- Software Development Engineer 1
+ Location:- Bhopal
+ Contact details:-  +91 7463 052 311
+ Date of Birth:-  25 Dec 2003
+ Date of joining:- 02 Feb 2026
+ Time zone shift:- Morning
+
+Technical Development Skills 
+
+Category	Skills / Technologies
+Programming Languages	Java, JavaScript, SQL
+Backend Development	Spring Boot, Spring MVC, Java Servlets, REST APIs
+Frontend Technologies	HTML, CSS, Bootstrap, React
+Databases	MySQL, Oracle Database
+Tools & Platforms	Git, GitHub, IntelliJ IDEA, Eclipse, VS Code
+Technologies & Frameworks	Apache Kafka, Docker
+Cloud Platforms	AWS (EC2, S3, RDS)
+
+Professional Introduction: 
+Hi, I am Talib,  a full stack java developer with focus  in developing  applications using Java and cloud technologies.
+My core technical expertise includes Java, Spring Boot, Microservices, REST APIs and Nodejs where I design and develop scalable backend services and distributed systems.
+On the frontend side, I am working with  React and Nextjs to build responsive and user-friendly interfaces.
+For databases, I am comfortable working with SQL, PostgreSQL and MongoDB, where I handle data modeling, query optimization, and database integration with backend services.
+
+
+
+🤵Anshika Sarathe
+
+
+Name:- Anshika Sarathe
+Job title:- Software Development Engineer 1
+Location:- Bhopal
+Contact details:- +91-7804004566
+Date of Birth:-  02 Sep 2004
+Date of joining:- 23 March 2026
+Time zone shift:- Morning
+
+
+Technical Development Skills
+	
+Category	Skills / Technologies
+Programming & Scripting	Java
+Frontend Development	HTML5, CSS3
+Backend & API Development	Spring Boot, Hibernate, JPA, JDBC, RESTful APIs, Microservices
+Databases & Data Management	MySQL, DBMS
+Testing & Automation	JUnit, Mockito, Unit Testing, API Testing (Postman)
+Tools & DevOps	Git, GitHub, Maven, IntelliJ IDEA, VS Code, Agile, Scrum
+
+
+Professional Introduction: 
+
+Java Developer with experience in building scalable web applications, RESTful APIs, and microservices using Java, Spring Boot, Hibernate, and SQL. Skilled in backend development, debugging, version control, and Agile methodologies. Strong understanding of OOP, MVC architecture, Data Structures, and design patterns. Experience working on loan management systems and e-commerce platforms with full CRUD functionality and database integration.
+
+
+🤵Raunak Dhanotiya
+
+
+
+Name:- Raunak Dhanotiya
+Job title:- Software Engineer 1
+Location:- Bhopal  
+Contact details:- +91 7878421178 
+Date of Birth:-  14 Jan 2003 
+Date of joining:- 30 March 2026 
+Time zone shift:- Morning  
+ 
+Technical Development Skills
+
+Category	Skills / Technologies
+Programming Languages	Java, JavaScript, SQL
+Frontend Development	React.js, HTML, CSS, Responsive Design
+Backend & API Development	RESTful APIs, Spring Boot
+Databases & Data Management	PostgreSQL, MySQL (optional to add)
+Tools	Git, GitHub
+ 
+ 
+
+Short professional introduction: 
+Full Stack Developer with strong expertise in building scalable, end-to-end web applications. Proficient in developing dynamic user interfaces using React.js and designing robust backend systems with Spring Boot and Java. Experienced in handling complex projects, ensuring seamless API integration, and maintaining efficient database management.
+
+Aditya Kumar
+
+
+Name:- Aditya Kumar
+Job title:- Software Development Engineer
+Location:- Bhopal 
+Contact details:- +91 8294149476 
+Date of Birth:- 22 Oct 2003 
+Date of joining: 21 Sept 2026 
+Time zone shift:- Morning  
+ 
+
+Technical Development Skills
+ 
+
+Category 
+
+Skills / Technologies 
+
+Programming 
+
+Java, Python, JavaScript 
+
+
+Professional Introduction:  
+I am a technology-driven Software Development Engineer passionate about building scalable applications, engineering efficient solutions, and exploring emerging technologies. My professional interests span across Java, Spring Boot, React, RESTful APIs, cloud computing, and modern software engineering practices. I enjoy tackling complex challenges, understanding system architecture, and transforming ideas into reliable, user-focused applications.
+Beyond technology, I have a keen interest in travelling, exploring new destinations, and experiencing different cultures. These experiences have shaped my adaptability, broadened my perspective, and strengthened my curiosity to learn and grow. I believe in continuous improvement, meaningful collaboration, and staying ahead in an ever-evolving tech landscape while creating solutions that make a real difference.
+
+Kishan Singh
+
+
+Name:- Kishan Singh
+Job title:-  Software Development Engineer intern
+Location:- Bhopal 
+Contact details:- 7542096314
+Date of Birth:- 17 Jan 2002
+Date of joining: 7 July 2026 
+Time zone shift:- Morning  
+ 
+Technical Development Skills 
+ 
+Category 	Skills / Technologies 
+Programming 	Java, JavaScript 
+Frameworks 	Spring Boot, React
+Databases 	MySQL
+Tools & Platforms 	Git, Docker
+Cloud Platforms 	AWS 
+Architecture & Development 	API Development, Microservices Architecture 
+ 
+Professional Introduction:
+I am a passionate Software Development Engineer with a strong foundation in Java, JavaScript, SQL, and backend development. I specialize in developing scalable and efficient software applications using Java, Spring Boot, React, and RESTful APIs.
+I have practical experience in backend development, database management, Spring Security, JWT Authentication, and Microservices Architecture. I also have hands-on exposure to AWS cloud services, including EC2, S3, Lambda, API Gateway, and RDS, along with Docker for containerization and application deployment.
+I am continuously learning and improving my technical skills to build secure, reliable, and high-performance applications. I enjoy solving technical challenges, exploring new technologies, and developing innovative software solutions.
+
+Azan Khan
+
+
+
+
+Name:- Azan khan
+Job title:- Software Development Engineer intern 
+Location:- Bhopal 
+Contact details:- +91 7999295891 
+Date of Birth:- 10 Sep 2005 
+Date of joining: 21 Oct 2026 
+Time zone shift:- Morning  
+Technical Development Skills 
+ 
+Category 	Skills / Technologies 
+Programming 	Java, Python, JavaScript, Typescipt
+Frameworks 	Spring Boot, React.js, Node.js 
+Databases 	MySQL, MongoDB 
+Tools & Platforms 	Git, GitHub, Docker
+Cloud Platforms 	AWS
+Architecture & Development 	API Development, Microservices Architecture 
+ 	 
+ 
+
+Professional Introduction: 
+ I am a passionate Computer Science professional currently working as a Java Full-Stack Intern at CloudNexus, where I focus on developing scalable applications, building backend solutions, and exploring modern technologies. With a strong foundation in software development, I enjoy turning ideas into practical solutions and continuously improving my technical skills.
+My journey in technology has helped me develop a problem-solving mindset, adaptability, and a strong passion for continuous learning. I enjoy working with technologies such as Java, Spring Boot, JavaScript, React, Node.js, and databases, while exploring new tools and frameworks to expand my knowledge.
+From developing full-stack applications to working on backend systems and exploring software testing, I strive to balance theoretical understanding with hands-on implementation. I enjoy collaborating with teams, taking on new challenges, exploring emerging technologies, and contributing to solutions that create meaningful impact.
+
+Eternals
+
+Monday, March 16, 2026
+4:03 PM
+
+
+🤵Sahil Gupta
+
+
+
+Name:- Sahil Gupta
+Job title:- Software Development Engineer (SDE-2)
+Location:- Bhopal
+Contact details:- +91 99771 83796
+Date of Birth:- 06 Dec 2002
+Date of joining: 20 Jan 2025
+Time zone shift:- Morning
+
+Technical Development Skills
+
+	Category	Skills / Technologies
+	Programming & Scripting	Python (FastAPI, Django), JavaScript (ES6+), Node.js
+	Frontend Development	React.js, Redux, HTML5, CSS3, Responsive Design
+	Backend & API Development	RESTful APIs, FastAPI, Django, Node.js, SoapUI
+	Databases & Data Management	MySQL, PostgreSQL (SQL), MongoDB (NoSQL), Database Design, Query Optimization
+	Testing & Automation	Playwright (E2E Testing), SoapUI
+	Tools & DevOps	Git, Jira, Dynatrace (Monitoring), CloudWatch
+	
+
+Short professional introduction/bio: 
+Full Stack Developer with 1.2 years of experience specializing in building scalable, end-to-end web applications. Expert in developing high-performance user interfaces with React.js and robust backend architectures using Node.js and Python (FastAPI, Django). Proven track record in managing complex data environments across SQLand NoSQL (MongoDB) databases, ensuring seamless API integration and system monitoring.
+👤Harsh Mankar
+
+
+
+Job Title: Associate Data Engineer- 1
+Location: Bhopal, MP
+Contact: 77250 46332
+Date of Joining:  1 September 2025
+Time Zone: Morning
+Date of Birth- 1 Oct 2004
+
+Key Skills & Expertise
+
+Category	Skills
+Programming & Querying	Python, PySpark, Pandas, NumPy, Matplotlib
+Data Visualization Tools	Power BI, Tableau, Advanced MS Excel
+Analytical Abilities	Data Cleaning, Exploratory Data Analysis (EDA), ETL, Insight Generation
+Data & Web Technologies	Databricks, Snowflake, Apache Kafka, Docker, Airflow
+Cloud Technologies	AWS, Azure, Google Cloud
+
+
+Professional Introduction
+ I am Harsh Mankar and I am a Data Engineer who draws inspiration from beyond the screen to build smarter, more resilient systems.
+My drive to untangle complex information and build seamless data pipelines comes from a familiar place: the satisfaction of perfectly aligning a Rubik’s cube. I look for the most efficient, elegant patterns to organize data, rather than just writing code.
+When it comes to tackling high-stakes projects or diving into new challenges, I pull directly from the strategic mindset and split-second adaptability required in competitive eSports like Valorant and BGMI. The focus needed to clutch a round translates directly into how I solve problems and troubleshoot under pressure—a resilience I’ve put to the test by balancing my final-year studies with a demanding night-shift role.
+To keep my collaborative edge and agility sharp, I look to my time on the football pitch and the badminton court. For me, the energy, teamwork, and tactics used in play are the exact tools I need to innovate and succeed in data engineering.
+
+👤Suryansh Chouhan
+
+
+
+Job Title: Associate Data Engineer- 1
+Location: Bhopal, MP
+Contact: 62325 70866
+Date of Joining: 9 February 2026
+Time Zone: Morning
+Date of Birth- 11 Dec 2002
+
+Key Skills & Expertise
+
+Category	Skills
+Programming	Python, SQL
+Data & Web Technologies	Snowflake, Databricks, Apache Kafka, Apache Airflow, Docker, Microsoft Fabric
+Cloud Technologies	AWS, Azure
+
+
+Professional Introduction
+I am a Data Engineer, where I focus on building end-to-end ETL pipelines and working on 
+cloud platforms like AWS and Azure.
+I enjoy competitive esports like Valorant, Apex Legends, etc. Though, I find mostly myself busy with learning about astronomy and software tools. My curiosity and excitement to learn new data engineering tools and solving problems are what drive me to work every day. 
+
+
+👤Priyanshi Shrivastava
+
+
+
+Job Title: Associate Data Engineer- 1
+Location: Bhopal, MP
+Contact: 62600 32015
+Date of Joining: 23 February 2025
+Time Zone: Morning
+Date of Birth- 18 Feb 2004
+
+Key Skills & Expertise
+
+Category	Skills
+Programming Languages	Python, SQL, Java
+Data Engineering & ETL	Data Pipelines, Data Processing, Data Transformations
+Databases & Warehousing	PostgreSQL, Snowflake, MySQL
+Cloud & Big Data Tools	Microsoft Fabric, AWS (Basics), Microsoft Azure
+Data Visualization & BI	Power BI, Tableau (Dashboard Creation, Interactive Visualizations)
+APIs & Backend	REST API Concepts, Django
+Data Analytics & Reporting	Data Cleaning, Data Analysis, Insight Generation
+
+Professional Introduction
+I’m an aspiring Data Engineer with a passion for turning raw data into meaningful insights. I love learning and exploring new things every day, which keeps me curious and adaptable. Outside of work, I enjoy reading, solving puzzles, writing creatively, playing badminton, and traveling. Something different about me is that I love finding connections and patterns in everyday life, whether it’s in nature, people, or stories—it helps me bring a unique perspective to problem-solving and analysis.
+
+👤Khushboo Padmakar
+
+
+
+Job Title: Associate Data Engineer-1
+Location: Bhopal, MP
+Contact: 78048 81950
+Date of Joining: 23 February 2026
+Time Zone: Night
+Date of Birth- 24 Sept 2004
+
+Key Skills & Expertise
+
+Category	Skills
+Programming	Python, SQL, Java
+Data Engineering	Data Pipeline Development, ETL Processes, Data Processing
+Databases	PostgreSQL, MySQL, Snowflake
+Tools & Platforms	Microsoft Fabric, Databricks
+Data Visualization	Power BI, Tableau
+Cloud Platforms	AWS, Azure
+
+Professional Introduction
+My name is Khushboo Padmakar. I am a motivated and disciplined individual with a positive attitude towards learning and personal growth.
+I have a strong interest in playing volleyball, which has helped me build qualities like teamwork, leadership, and time management. It also keeps me active and focused.
+I consider myself adaptable, responsible, and eager to take on new challenges. I always try to give my best in every opportunity and continuously work on improving myself.
+
+
+👤Avinash Singh
+
+
+Job Title: Associate Data Engineer Intern                        
+Location :  Bhopal
+Date of Birth :18 Feb 2003
+Time Zone: Morning
+Date of Joining: 03 Aug 2026
+Contact : 9608303439
+
+ Key Skills & Expertise
+
+Category	Technologies
+Programming	Python, SQL
+Big Data	Apache Spark, PySpark
+Data Platform	Databricks, Delta Lake
+Cloud 	Azure, AWS
+Data Quality	Data Validation, Data Reconciliation
+ETL/ELT	Data Ingestion, Data Transformation, Data Integration
+Workflow Orchestration	Apache Airflow
+Streaming	Apache Kafka
+Database	SQL Server, MySQL
+AI/ML	Machine Learning, NLP, RAG, LangChain, LangGraph, LLMs, Prompt Engineering
+Version Control	Git, GitHub
+DevOps	Docker
+ 
+Professional Introduction
+
+I'm Avinash Singh . I work as a Data Engineer and Data Scientist Intern at Cloud Nexus, primarily focusing on Python, SQL, PySpark, Databricks, and cloud technologies.
+My experience includes building and maintaining scalable data pipelines, data ingestion, ETL/ELT workflows, data transformation, and data validation. I have worked with cloud platforms like Azure and AWS, along with technologies such as Azure Data Factory, ADLS Gen2, Delta Lake, and Snowflake.
+Along with Data Engineering, I also work on Data Science and Machine Learning solutions, including data preprocessing, exploratory data analysis, model development, model evaluation, and deployment using Python, Pandas, NumPy, and Scikit-learn.
+I also work on Generative AI and LLM-based applications, including RAG pipelines, NLP solutions, prompt engineering, and LLM integration. I use frameworks and technologies such as LangChain, LangGraph, Vector Databases, and Agentic AI to develop intelligent applications and automate business workflows.
+My primary focus is on building end-to-end Data and AI solutions, from data ingestion and processing to machine learning model development and production-ready AI applications that solve real-world business problems.
+
+Shivani Kushwaha
+
+
+Name – Shivani Kushwaha
+Location – Katara Hills Bhopal
+Date of Birth – 08 Sep 2004
+Date of Joining – 28 Sep 2026
+Contanct– 7909325856
+Time Zone: Morning Shift
+
+ Key Skills & Expertise
+ 
+Category	Technologies
+Programming	Python, SQL
+Data Platform	Databricks, Delta Lake, Snowflake, DBT
+Cloud 	Azure, AWS
+Data Quality	Data Validation, Data Reconciliation
+ETL/ELT	Data Ingestion, Data Transformation, Data Integration
+Workflow Orchestration	Apache Airflow
+Database	 MySQL, PostgreSQL
+AI/ML	Machine Learning, NLP, RAG, LangChain, LangGraph, LLMs, Prompt Engineering, Generative AI
+Version Control	Git, GitHub
+ 
+Professional Introduction
+
+I'm Shivani, a Data Engineer Intern at Cloud Nexus. I specialize in building end-to-end data pipelines using Python, SQL, PySpark, Airflow, Databricks, and Snowflake, along with cloud platforms like AWS and Azure. My work involves data ingestion, transformation, orchestration, real-time data processing, and data quality management.
+Alongside Data Engineering, I also work with Machine Learning and Generative AI, exploring technologies such as LangChain, LangGraph, RAG, Vector Databases, and LLMs to build intelligent applications and automate business workflows. I'm passionate about working with modern data and AI technologies to develop scalable solutions for real-world business challenges.
+
+
+
+Aditya Yadav
+
+Job Title: Data Engineer Intern
+Department: Data 
+Location: Bhopal, MP
+Contact: 9013225531
+Date of Joining: 21 September 2026
+Time Zone: Night Shift
+Key Skills & Expertise
+
+Category	Skills
+Programming & Querying	Python, SQL (Framework-Level Execution)
+Data Engineering & Warehousing	ETL Pipeline Development & Refactoring, Dimensional & Fact Data Modeling, Amazon Redshift, Snowflake, Databricks
+Cloud & Serverless Technologies	AWS (S3, AWS Glue, AWS Lambda)
+Testing & Collaboration	Data Validation & QA/Dev Environment Testing, Git Merge Requests & Code Review Resolution, Agile Delivery & Cross-Team Collaboration
+ 
+Professional Introduction
+I’m a data engineer currently working as an Intern in Cloud Nexus, where I focus on building reliable ETL pipelines and scalable warehouse models.
+From developing Redshift DDLs and refactoring Python load scripts for the data pipelines I’ve learned to combine structured problem-solving with a hands-on approach to solve real data challenges. I enjoy learning new things, working with strong teams, and building data solutions that make a meaningful impact on the organization's growth.
+ 
+ Vimlesh Tiwari
+
+
+Name: Vimlesh Tiwari
+Job title: Associate Data Engineer  Intern
+Contact: 8269969750
+Date of joining: 21 Oct 2026
+Time zone: Morning
+Date of birth: 08 April 2005
+Key Skills & Expertise
+Category	Skills / Technologies
+Programming & Scripting	Python, SQL
+Data Engineering & ETL	Data Pipelines, Data Ingestion, Data Processing, Data Transformation, Data Validation
+Databases & Warehousing	Snowflake, PostgreSQL, MySQL
+Cloud Platforms	Microsoft Azure (Function App, Blob Storage, ADLS Gen2), AWS (S3, EC2, IAM, AWS Glue)
+Azure & DevOps Tools	Microsoft Fabric, Azure Data Factory (ADF), SSMS
+Data Platforms & Streaming	Databricks, Apache Spark, Apache Kafka, Flink
+Orchestration & Containers	Apache Airflow, Docker
+Analytics & Visualization	Power BI (DAX, Power Query), Tableau, Excel, Pandas, NumPy, Matplotlib, Seaborn
+AI & LLM Development	LangChain, LangGraph, LLMs, RAG, LLM API Integration
+Tools & Core Concepts	Git, GitHub, Data Structures, OOP, Machine Learning, AI
+
+Professional Introduction
+I’m an Associate Data Engineer at CloudNexus IT Solutions. I work with data engineering tools and cloud platforms to support data ingestion, processing, transformation, orchestration, and analytics. I enjoy learning new technologies, taking ownership of tasks, and collaborating actively with colleagues.
+
+
+ 
+
+
+Bhoomi Dubey
+
+
+Name: Bhoomi Dubey
+Job title: Associate Data Engineer 
+Contact: 9424589140
+Date of joining: 21 Oct 2026
+Time zone: Morning
+Date of birth: 09 October 2005
+
+ Key Skills & Expertise
+
+Category	Skills / Technologies
+Programming & Scripting	Python, SQL, Java
+Data Engineering & ETL	Data Pipelines, Data Ingestion, Data Processing, Data Transformation, Data Validation
+Databases & Warehousing	Snowflake, MySQL
+Cloud Platforms	Microsoft Azure, AWS (S3, EC2, RDS, Lambda, IAM, AWS Glue)
+Azure & DevOps Tools	Azure Data Factory (ADF), Azure Functions,  Azure Synapse, Azure Key Vault, SSIS, SSMS
+Data Platforms & Streaming	Databricks, Apache Kafka
+Orchestration & Containers	Apache Airflow, Docker
+Analytics & Visualization	Power BI (DAX, Power Query), Excel, Pandas, NumPy, Matplotlib, Seaborn
+Tools & Core Concepts	Git, GitHub, Data Structures, OOP, Machine Learning
+
+
+I’m Bhoomi Dubey, Data Engineer Trainee at Cloudnexus Digiweb Services Pvt. Ltd. I’m interested in data analytics, machine learning, and data engineering, and enjoy working with data to discover patterns and build practical applications. My experience includes Python, SQL, data analysis libraries, machine learning tools, and application development technologies. I have developed projects such as MediPredict and an AI Career Recommender, and I’m keen to keep learning, take ownership of tasks, and contribute collaboratively to team projects.
+
+
+Vaishnavi Singh
+
+
+Name: Vaishnavi Singh
+Job title: Associate Data Engineer  Intern
+Contact: 6268447427
+Date of joining: 21 Oct 2026
+Time zone: Morning
+Date of birth: 11 Oct 2004
+
+Key Skills & Expertise
+
+Category	Technologies
+Programming	Python, SQL, Java
+Big Data & Streaming	Flink, PyFlink, Kafka, Spark, PySpark
+Databases & Warehousing	PostgreSQL, MySQL, SQL Server, SSMS, Snowflake
+Cloud & Data Platforms	AWS S3, Glue, IAM, Azure, ADF, Fabric, Databricks
+ETL & Data Pipelines	SSIS, ETL, Data Ingestion, Data Transformation, Data Integration
+Development Tools	Docker, Git, GitHub, VS Code, Jupyter
+Analytics & Visualization	Power BI, DAX, Excel, Pandas, NumPy, Matplotlib, Seaborn
+
+
+ Professional Introduction 
+I am an Associate Data Engineer  Trainee at Cloud Nexus with hands-on experience in developing ETL pipelines, data processing workflows, and cloud-based data solutions. I am interested in exploring new technologies, learning emerging data engineering tools, and continuously improving my technical skills 
+
+
+
